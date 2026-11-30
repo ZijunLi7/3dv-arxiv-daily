@@ -14,10 +14,15 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.09.29 - 2026.11.25_
+_Select paper in 2026.09.30 - 2026.11.27_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**InstanceRecon: Instance-Decomposed Scene Reconstruction from Sparse Views**|Katharina Schmid et.al.|[2611.37891](http://arxiv.org/abs/2611.37891)|N/A|
+|**2026-11-27**|**MGOE: Mask-Guided Object Exclusion for Feed-Forward 3D Reconstruction**|Yuhang Zhang et.al.|[2611.37560](http://arxiv.org/abs/2611.37560)|N/A|
+|**2026-11-27**|**FReSH: Feed-Forward Joint Reconstruction of Scene-Hand from Uncalibrated Sparse Videos**|Yumeng Liu et.al.|[2611.36957](http://arxiv.org/abs/2611.36957)|N/A|
+|**2026-11-26**|**VGGT- $μ$ : Lightweight Relative Pose Regression at Scale**|Ludvig Dillén et.al.|[2611.36151](http://arxiv.org/abs/2611.36151)|N/A|
+|**2026-11-26**|**Reconsolidatable Streaming 3D Reconstruction**|Yihang Chen et.al.|[2611.36099](http://arxiv.org/abs/2611.36099)|N/A|
 |**2026-11-25**|**Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction**|Yiheng Han et.al.|[2611.33964](http://arxiv.org/abs/2611.33964)|N/A|
 |**2026-11-24**|**Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action**|Yueh-Cheng Liu et.al.|[2611.33137](http://arxiv.org/abs/2611.33137)|N/A|
 |**2026-11-24**|**X-3DComposer: Feed-Forward 3D Scene Composition with Any Assets from Any Views**|Zidian Qiu et.al.|[2611.32491](http://arxiv.org/abs/2611.32491)|N/A|
@@ -143,8 +148,4 @@ _Select paper in 2026.09.29 - 2026.11.25_
 |**2026-10-01**|**RelationVGGT: Visual Geometry Transformers for 3D Spatial Relation Segmentation**|Minsu Kim et.al.|[2610.00970](http://arxiv.org/abs/2610.00970)|N/A|
 |**2026-09-30**|**Centralized Multi-UAV Exploration and 3D Reconstruction Using Single-UAV Planners**|João Félix Mendes et.al.|[2609.40208](http://arxiv.org/abs/2609.40208)|N/A|
 |**2026-09-30**|**Matisse: Evidence-Space Reasoning for Active 3D Reconstruction**|Xihang Yu et.al.|[2609.38746](http://arxiv.org/abs/2609.38746)|N/A|
-|**2026-09-29**|**Pow3R-SLAM: Real-Time RGB-D SLAM with 3D Reconstruction Priors**|Christopher Kolios et.al.|[2609.38054](http://arxiv.org/abs/2609.38054)|N/A|
-|**2026-09-29**|**Collision-Aware and Observation-Aligned Object-Centric Scene Reconstruction from Point Cloud**|Yuxuan Xie et.al.|[2609.37260](http://arxiv.org/abs/2609.37260)|N/A|
-|**2026-09-29**|**SFE-VGGT: Source-Free VGGT Distillation for Event-Based Monocular Depth Estimation**|Thai Duy Nguyen et.al.|[2609.36929](http://arxiv.org/abs/2609.36929)|N/A|
-|**2026-09-29**|**Does the VGGT Family Need All Its Layers?**|Fengyi Zhang et.al.|[2609.36842](http://arxiv.org/abs/2609.36842)|N/A|
 
