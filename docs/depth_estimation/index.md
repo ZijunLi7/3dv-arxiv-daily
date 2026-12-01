@@ -14,10 +14,13 @@ title: Depth Estimation
 
 ## Depth Estimation
 
-_Select paper in 2026.09.30 - 2026.11.27_
+_Select paper in 2026.10.01 - 2026.11.30_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**PG-MCPM: Physics-Guided Multi-Carrier Phase Matching with Learned Depth for Single-Shot 3D Profilometry**|Rhys G. Evans et.al.|[2611.41609](http://arxiv.org/abs/2611.41609)|N/A|
+|**2026-11-29**|**Selecting the Minimizer: Test-Time Depth Completion Beyond the Measured Pixels**|Yuhyun Kim et.al.|[2611.39837](http://arxiv.org/abs/2611.39837)|N/A|
+|**2026-11-27**|**Learning Geometry-Aware Spatio-Temporal Representations for Depth-Enhanced Visual Relocalization**|Deben Lu et.al.|[2611.38215](http://arxiv.org/abs/2611.38215)|N/A|
 |**2026-11-25**|**$S^3$ : Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM**|Karthik Shaji et.al.|[2611.35174](http://arxiv.org/abs/2611.35174)|N/A|
 |**2026-11-25**|**ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors**|Lingxiang Hu et.al.|[2611.34480](http://arxiv.org/abs/2611.34480)|N/A|
 |**2026-11-25**|**Plausible Is Not Proven: Testing Failure Explanations in Monocular Depth Estimation**|Zeeshan Ali et.al.|[2611.34393](http://arxiv.org/abs/2611.34393)|N/A|
@@ -80,5 +83,4 @@ _Select paper in 2026.09.30 - 2026.11.27_
 |**2026-10-02**|**Less Decoder is More Encoder: Geometric Representation Learning from Novel View Synthesis**|Keerthi Kaashyap et.al.|[2610.03717](http://arxiv.org/abs/2610.03717)|N/A|
 |**2026-10-02**|**Depth Hypothesis Guided Iterative Refinement for Event-Image Monocular Depth Estimation**|Daikun Liu et.al.|[2610.03439](http://arxiv.org/abs/2610.03439)|N/A|
 |**2026-10-01**|**Semantic RGB--Depth Based Surgical Skill Assessment in Microscopic Stereo Videos**|Jecia Z. Y. Mao et.al.|[2610.01205](http://arxiv.org/abs/2610.01205)|N/A|
-|**2026-09-30**|**Decoupling Spherical Reasoning from Dense Prediction for 360 Depth Estimation**|Zhijie Shen et.al.|[2609.38856](http://arxiv.org/abs/2609.38856)|N/A|
 

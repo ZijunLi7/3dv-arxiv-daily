@@ -14,10 +14,20 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.09.30 - 2026.11.27_
+_Select paper in 2026.10.01 - 2026.11.30_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction**|Frano Rajič et.al.|[2611.41905](http://arxiv.org/abs/2611.41905)|N/A|
+|**2026-11-30**|**Stable3R: Streaming 3D Reconstruction with Stable Geometric References**|Jincheng Xiong et.al.|[2611.41722](http://arxiv.org/abs/2611.41722)|N/A|
+|**2026-11-30**|**CoAgent3D: Relation-Guided Cooperative Repair for Agentic 3D Scene Reconstruction**|Ziyang Huang et.al.|[2611.41251](http://arxiv.org/abs/2611.41251)|N/A|
+|**2026-11-30**|**IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction**|Guanfeng Tang et.al.|[2611.41178](http://arxiv.org/abs/2611.41178)|N/A|
+|**2026-11-30**|**VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction**|Rui Xu et.al.|[2611.41137](http://arxiv.org/abs/2611.41137)|N/A|
+|**2026-11-30**|**IDSet-3D: Benchmarking 3D Reconstruction against What the Views Determine**|Jialang Liu et.al.|[2611.40685](http://arxiv.org/abs/2611.40685)|N/A|
+|**2026-11-30**|**RAPP3R: Reinforcing Object Relationship for Physically Plausible 3D Reconstruction**|Seungwoo Yoon et.al.|[2611.40500](http://arxiv.org/abs/2611.40500)|N/A|
+|**2026-11-29**|**GAMMA: Gaussian Mixture Model Autoencoder for LiDAR Reconstruction**|Davide Possenti et.al.|[2611.40139](http://arxiv.org/abs/2611.40139)|N/A|
+|**2026-11-29**|**Nav3R: Streaming Scene Reconstruction for Embodied Understanding and Navigation**|Jiaming Zhao et.al.|[2611.39285](http://arxiv.org/abs/2611.39285)|N/A|
+|**2026-11-28**|**Keystone: Proper Refinement Matters More Than Accurate SfM Initialization**|Sithu Aung et.al.|[2611.39121](http://arxiv.org/abs/2611.39121)|N/A|
 |**2026-11-27**|**InstanceRecon: Instance-Decomposed Scene Reconstruction from Sparse Views**|Katharina Schmid et.al.|[2611.37891](http://arxiv.org/abs/2611.37891)|N/A|
 |**2026-11-27**|**MGOE: Mask-Guided Object Exclusion for Feed-Forward 3D Reconstruction**|Yuhang Zhang et.al.|[2611.37560](http://arxiv.org/abs/2611.37560)|N/A|
 |**2026-11-27**|**FReSH: Feed-Forward Joint Reconstruction of Scene-Hand from Uncalibrated Sparse Videos**|Yumeng Liu et.al.|[2611.36957](http://arxiv.org/abs/2611.36957)|N/A|
@@ -146,6 +156,4 @@ _Select paper in 2026.09.30 - 2026.11.27_
 |**2026-10-01**|**HierGF: Hierarchical Gaussian Fields via Geometry-perception Message Passing for Sparse-view 3D Reconstruction**|Bi'an Du et.al.|[2610.01056](http://arxiv.org/abs/2610.01056)|N/A|
 |**2026-10-01**|**VASC: Value-Aware Sparse Attention with Cross-Layer Memory for Efficient 3D Reconstruction**|Junyi Wu et.al.|[2610.01013](http://arxiv.org/abs/2610.01013)|N/A|
 |**2026-10-01**|**RelationVGGT: Visual Geometry Transformers for 3D Spatial Relation Segmentation**|Minsu Kim et.al.|[2610.00970](http://arxiv.org/abs/2610.00970)|N/A|
-|**2026-09-30**|**Centralized Multi-UAV Exploration and 3D Reconstruction Using Single-UAV Planners**|João Félix Mendes et.al.|[2609.40208](http://arxiv.org/abs/2609.40208)|N/A|
-|**2026-09-30**|**Matisse: Evidence-Space Reasoning for Active 3D Reconstruction**|Xihang Yu et.al.|[2609.38746](http://arxiv.org/abs/2609.38746)|N/A|
 
