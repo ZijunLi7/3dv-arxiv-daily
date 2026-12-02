@@ -14,10 +14,16 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.01 - 2026.11.30_
+_Select paper in 2026.10.02 - 2026.12.01_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models**|Zhiheng Zhang et.al.|[2612.02105](http://arxiv.org/abs/2612.02105)|N/A|
+|**2026-12-01**|**Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video**|Dror Moran et.al.|[2612.02040](http://arxiv.org/abs/2612.02040)|N/A|
+|**2026-12-01**|**One 4RROW, Every Target: Unified 4D Reconstruction and Recognition**|Jasper Uijlings et.al.|[2612.01686](http://arxiv.org/abs/2612.01686)|N/A|
+|**2026-12-01**|**Unified 4D Reconstructor: Feed-Forward Dynamic Scene Reconstruction from Monocular Video with State Space Models**|Masahiro Ogawa et.al.|[2612.01487](http://arxiv.org/abs/2612.01487)|N/A|
+|**2026-12-01**|**Segmentation and quantification of surface defects in 3D reconstructions for damage assessment and inspection**|Jonathan Sterckx et.al.|[2612.01388](http://arxiv.org/abs/2612.01388)|N/A|
+|**2026-11-30**|**World Turing Machine: Learning Read-Write Memory for 3D Worlds**|Mingrui Wu et.al.|[2612.00140](http://arxiv.org/abs/2612.00140)|N/A|
 |**2026-11-30**|**Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction**|Frano Rajič et.al.|[2611.41905](http://arxiv.org/abs/2611.41905)|N/A|
 |**2026-11-30**|**Stable3R: Streaming 3D Reconstruction with Stable Geometric References**|Jincheng Xiong et.al.|[2611.41722](http://arxiv.org/abs/2611.41722)|N/A|
 |**2026-11-30**|**CoAgent3D: Relation-Guided Cooperative Repair for Agentic 3D Scene Reconstruction**|Ziyang Huang et.al.|[2611.41251](http://arxiv.org/abs/2611.41251)|N/A|
@@ -145,15 +151,4 @@ _Select paper in 2026.10.01 - 2026.11.30_
 |**2026-10-05**|**VGGT-Bridge: Beyond Sequential Pose Graphs via Coarse-Stride Skip Edges**|Sungjae Choi et.al.|[2610.06594](http://arxiv.org/abs/2610.06594)|N/A|
 |**2026-10-05**|**Structural Foundations of Nonlinear Systems with Unknown Inputs: The UID-Induced Normal Form and Minimal-Sensing Structure-from-Motion**|Agostino Martinelli et.al.|[2610.05939](http://arxiv.org/abs/2610.05939)|N/A|
 |**2026-10-02**|**GeoScaffold: Learning Compact Geometric Latents via Reconstruction for Efficient Vision-Language Navigation**|Yixuan Jiang et.al.|[2610.02697](http://arxiv.org/abs/2610.02697)|N/A|
-|**2026-10-01**|**Physical AI Smart Spaces: A Large-Scale Benchmark for Multi-Camera 3D Perception in Smart Spaces**|Yuxing Wang et.al.|[2610.02580](http://arxiv.org/abs/2610.02580)|N/A|
-|**2026-10-01**|**CLoSeR: Closing the Loop for Long-Context Streaming Reconstruction**|Moyang Li et.al.|[2610.01927](http://arxiv.org/abs/2610.01927)|N/A|
-|**2026-10-01**|**DecomVoxel: Harnessing 3D-Native Priors with Guided In-situ Denoising Optimization for Decompositional Scene Reconstruction**|Junfeng Ni et.al.|[2610.01914](http://arxiv.org/abs/2610.01914)|N/A|
-|**2026-10-01**|**LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction**|Zhening Huang et.al.|[2610.01863](http://arxiv.org/abs/2610.01863)|N/A|
-|**2026-10-01**|**ARROW: Arbitrary Reconstruction and Tracking of 4D Observations in the Wild**|Ilya Fradlin et.al.|[2610.01314](http://arxiv.org/abs/2610.01314)|N/A|
-|**2026-10-01**|**Dyna3: VLM-Guided Training-Free 4D Reconstruction via Depth Foundation Models**|Xinhao Xiang et.al.|[2610.01286](http://arxiv.org/abs/2610.01286)|N/A|
-|**2026-10-01**|**Resolving Mixed Single-Photon LiDAR Returns for Foreground-View and Hidden Scene Reconstruction**|Ziting Wen et.al.|[2610.01206](http://arxiv.org/abs/2610.01206)|N/A|
-|**2026-10-01**|**MVDG: Efficient Multi-view 3D Disambiguation on Unconstrained Real-World Images**|Hanyuan Xiao et.al.|[2610.01098](http://arxiv.org/abs/2610.01098)|N/A|
-|**2026-10-01**|**HierGF: Hierarchical Gaussian Fields via Geometry-perception Message Passing for Sparse-view 3D Reconstruction**|Bi'an Du et.al.|[2610.01056](http://arxiv.org/abs/2610.01056)|N/A|
-|**2026-10-01**|**VASC: Value-Aware Sparse Attention with Cross-Layer Memory for Efficient 3D Reconstruction**|Junyi Wu et.al.|[2610.01013](http://arxiv.org/abs/2610.01013)|N/A|
-|**2026-10-01**|**RelationVGGT: Visual Geometry Transformers for 3D Spatial Relation Segmentation**|Minsu Kim et.al.|[2610.00970](http://arxiv.org/abs/2610.00970)|N/A|
 

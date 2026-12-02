@@ -14,10 +14,20 @@ title: NeRF & Gaussian
 
 ## NeRF & Gaussian
 
-_Select paper in 2026.10.01 - 2026.11.30_
+_Select paper in 2026.10.02 - 2026.12.01_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**VersoGS: Editing the Hidden Side of a 3D Gaussian Scene from a Single Image**|Boyu Wei et.al.|[2612.02267](http://arxiv.org/abs/2612.02267)|N/A|
+|**2026-12-01**|**PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes**|Sibaek Lee et.al.|[2612.01495](http://arxiv.org/abs/2612.01495)|N/A|
+|**2026-12-01**|**PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments**|Fan Guo et.al.|[2612.01364](http://arxiv.org/abs/2612.01364)|N/A|
+|**2026-12-01**|**GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation**|Chengzhi Zhao et.al.|[2612.01342](http://arxiv.org/abs/2612.01342)|N/A|
+|**2026-12-01**|**4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution**|Weiyi Xue et.al.|[2612.01299](http://arxiv.org/abs/2612.01299)|N/A|
+|**2026-12-01**|**PGGR-Splat: Differentiable Polarization Guidance for Feed-Forward Gaussian Geometry Refinement**|Rongjia Yu et.al.|[2612.01184](http://arxiv.org/abs/2612.01184)|N/A|
+|**2026-12-01**|**USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting**|Thanh Nguyen Canh et.al.|[2612.01170](http://arxiv.org/abs/2612.01170)|N/A|
+|**2026-12-01**|**TweenGS: Supervising 4D Gaussians Between Captured Frames**|Jingong Chen et.al.|[2612.00762](http://arxiv.org/abs/2612.00762)|N/A|
+|**2026-12-01**|**Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views**|Wesley Khademi et.al.|[2612.00753](http://arxiv.org/abs/2612.00753)|N/A|
+|**2026-11-30**|**TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks**|Leo Segre et.al.|[2612.00210](http://arxiv.org/abs/2612.00210)|N/A|
 |**2026-11-30**|**FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows**|Guy Levy et.al.|[2611.41893](http://arxiv.org/abs/2611.41893)|N/A|
 |**2026-11-30**|**Foresight: Post-hoc Predictive Uncertainty for Dynamic Gaussian Splatting at Novel Views and Times**|Chamuditha Jayanga Galappaththige et.al.|[2611.41353](http://arxiv.org/abs/2611.41353)|N/A|
 |**2026-11-30**|**CASSI-GS: Explicit Gaussian Splatting for Unsupervised Spectral Snapshot Compressive Imaging**|Yutaro Iwamoto et.al.|[2611.40615](http://arxiv.org/abs/2611.40615)|N/A|
@@ -233,8 +243,4 @@ _Select paper in 2026.10.01 - 2026.11.30_
 |**2026-10-02**|**ManifoldSplat: Language-Guided Semantic Shape Editing of 3D Gaussian Head Avatars**|Antonio Canela et.al.|[2610.03599](http://arxiv.org/abs/2610.03599)|N/A|
 |**2026-10-02**|**PocketSplat: Mobile Gaussian Reconstruction via World-Space Latent Allocatio**|Wenzhi Guo et.al.|[2610.03192](http://arxiv.org/abs/2610.03192)|N/A|
 |**2026-10-02**|**Budgeted-GS: Real-Time Large-Scale Gaussian Splatting via Factoring LOD**|Haipeng Wang et.al.|[2610.03162](http://arxiv.org/abs/2610.03162)|N/A|
-|**2026-10-01**|**FactorSplat: Appearance-Controllable Gaussian Proxies for Medical Volume Rendering**|Zhongpai Gao et.al.|[2610.02382](http://arxiv.org/abs/2610.02382)|N/A|
-|**2026-10-01**|**EvenSplat: Coupled 2D-3D Decomposition for Gaussian Splatting under Exposure and Illumination Variation**|Tongyu Wu et.al.|[2610.01876](http://arxiv.org/abs/2610.01876)|N/A|
-|**2026-10-01**|**MEGA: Object-Level Mesh Extraction from 3D Gaussian Splatting via Spatial Visual Distillation**|Liwei Liao et.al.|[2610.01707](http://arxiv.org/abs/2610.01707)|N/A|
-|**2026-10-01**|**Affine-Aligned Atlas for Canonical Gaussian Construction in Video Representation**|Masaya Takabe et.al.|[2610.01114](http://arxiv.org/abs/2610.01114)|N/A|
 
