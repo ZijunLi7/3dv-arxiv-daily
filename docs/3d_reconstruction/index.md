@@ -14,10 +14,19 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.02 - 2026.12.01_
+_Select paper in 2026.10.04 - 2026.12.02_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**LoP3R: Long Sequence Panoramic 3D Reconstruction**|Mungyeom Kim et.al.|[2612.04356](http://arxiv.org/abs/2612.04356)|N/A|
+|**2026-12-02**|**ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait**|Liming Kuang et.al.|[2612.04350](http://arxiv.org/abs/2612.04350)|N/A|
+|**2026-12-02**|**Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation**|Yang Yi et.al.|[2612.04330](http://arxiv.org/abs/2612.04330)|N/A|
+|**2026-12-02**|**Picture over Parallax: A Cue-Conflict Study of Feed-Forward 3D Reconstruction Models**|Zichuan Zhan et.al.|[2612.03965](http://arxiv.org/abs/2612.03965)|N/A|
+|**2026-12-02**|**PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction**|Yijing Guo et.al.|[2612.03790](http://arxiv.org/abs/2612.03790)|N/A|
+|**2026-12-02**|**AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT**|Yao Shan et.al.|[2612.03732](http://arxiv.org/abs/2612.03732)|N/A|
+|**2026-12-02**|**Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT- $Ω$**|Tsun-Yi Yang et.al.|[2612.03699](http://arxiv.org/abs/2612.03699)|N/A|
+|**2026-12-02**|**Complete3D: Unified 3D Scene Reconstruction and Completion**|Zirui Wang et.al.|[2612.03578](http://arxiv.org/abs/2612.03578)|N/A|
+|**2026-12-01**|**Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction**|James Tu et.al.|[2612.02742](http://arxiv.org/abs/2612.02742)|N/A|
 |**2026-12-01**|**Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models**|Zhiheng Zhang et.al.|[2612.02105](http://arxiv.org/abs/2612.02105)|N/A|
 |**2026-12-01**|**Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video**|Dror Moran et.al.|[2612.02040](http://arxiv.org/abs/2612.02040)|N/A|
 |**2026-12-01**|**One 4RROW, Every Target: Unified 4D Reconstruction and Recognition**|Jasper Uijlings et.al.|[2612.01686](http://arxiv.org/abs/2612.01686)|N/A|
@@ -150,5 +159,4 @@ _Select paper in 2026.10.02 - 2026.12.01_
 |**2026-10-05**|**Less Context, Better Geometry: Masked Geometric Encoder for Robust 3D Foundation Models**|Zhimin Shao et.al.|[2610.06813](http://arxiv.org/abs/2610.06813)|N/A|
 |**2026-10-05**|**VGGT-Bridge: Beyond Sequential Pose Graphs via Coarse-Stride Skip Edges**|Sungjae Choi et.al.|[2610.06594](http://arxiv.org/abs/2610.06594)|N/A|
 |**2026-10-05**|**Structural Foundations of Nonlinear Systems with Unknown Inputs: The UID-Induced Normal Form and Minimal-Sensing Structure-from-Motion**|Agostino Martinelli et.al.|[2610.05939](http://arxiv.org/abs/2610.05939)|N/A|
-|**2026-10-02**|**GeoScaffold: Learning Compact Geometric Latents via Reconstruction for Efficient Vision-Language Navigation**|Yixuan Jiang et.al.|[2610.02697](http://arxiv.org/abs/2610.02697)|N/A|
 

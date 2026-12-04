@@ -14,10 +14,20 @@ title: NeRF & Gaussian
 
 ## NeRF & Gaussian
 
-_Select paper in 2026.10.02 - 2026.12.01_
+_Select paper in 2026.10.04 - 2026.12.02_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting**|Seungkwon Yang et.al.|[2612.04098](http://arxiv.org/abs/2612.04098)|N/A|
+|**2026-12-02**|**EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding**|Mengjiao Ma et.al.|[2612.03828](http://arxiv.org/abs/2612.03828)|N/A|
+|**2026-12-02**|**EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments**|Zhenyu Liang et.al.|[2612.03496](http://arxiv.org/abs/2612.03496)|N/A|
+|**2026-12-02**|**SplatAtlas: A Reusable State-Level Benchmark for Gaussian Splatting**|Xuan Lin et.al.|[2612.03433](http://arxiv.org/abs/2612.03433)|N/A|
+|**2026-12-02**|**Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement**|Ruoyu Wu et.al.|[2612.03233](http://arxiv.org/abs/2612.03233)|N/A|
+|**2026-12-02**|**STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification**|Sangwoon Kwak et.al.|[2612.03230](http://arxiv.org/abs/2612.03230)|N/A|
+|**2026-12-02**|**TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering**|Teng Wang et.al.|[2612.03164](http://arxiv.org/abs/2612.03164)|N/A|
+|**2026-12-02**|**CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting**|Yizhao Wang et.al.|[2612.03163](http://arxiv.org/abs/2612.03163)|N/A|
+|**2026-12-02**|**VLA-ED: View-Level Asymmetric Environmental Change Detection via Adaptive Gaussian Splatting and Probabilistic Mask Learning**|Teng Wang et.al.|[2612.03148](http://arxiv.org/abs/2612.03148)|N/A|
+|**2026-12-02**|**ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis**|Shuocheng Yang et.al.|[2612.02961](http://arxiv.org/abs/2612.02961)|N/A|
 |**2026-12-01**|**VersoGS: Editing the Hidden Side of a 3D Gaussian Scene from a Single Image**|Boyu Wei et.al.|[2612.02267](http://arxiv.org/abs/2612.02267)|N/A|
 |**2026-12-01**|**PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes**|Sibaek Lee et.al.|[2612.01495](http://arxiv.org/abs/2612.01495)|N/A|
 |**2026-12-01**|**PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments**|Fan Guo et.al.|[2612.01364](http://arxiv.org/abs/2612.01364)|N/A|
@@ -235,12 +245,4 @@ _Select paper in 2026.10.02 - 2026.12.01_
 |**2026-10-05**|**Casual Flash Lighting for Gaussian Splat Inverse Rendering**|Jiamin Xu et.al.|[2610.06035](http://arxiv.org/abs/2610.06035)|N/A|
 |**2026-10-06**|**SteadySplats: Resampling of Low-Variance Gaussians for High-Fidelity Stochastic Rendering**|Felix Windisch et.al.|[2610.05576](http://arxiv.org/abs/2610.05576)|N/A|
 |**2026-10-04**|**Mobile-4DGS: Unified Static-Dynamic Real-time Mobile Gaussian Splatting**|Xiaobiao Du et.al.|[2610.05289](http://arxiv.org/abs/2610.05289)|N/A|
-|**2026-10-03**|**Sparse-View 4D Gaussian Splatting via Spatiotemporal Priors and Generative Assistance**|Shengqi Wang et.al.|[2610.04606](http://arxiv.org/abs/2610.04606)|N/A|
-|**2026-10-03**|**LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning**|Sinan Wang et.al.|[2610.04351](http://arxiv.org/abs/2610.04351)|N/A|
-|**2026-10-03**|**A differentiable Lagrangian-coupled 3D Gaussian Splatting-SPH model for forward simulation and inverse analysis in solid mechanics**|Tian Xu et.al.|[2610.04336](http://arxiv.org/abs/2610.04336)|N/A|
-|**2026-10-03**|**Sparse-GS2Mesh: 3D Gaussian Splatting Guided by Novel Stereo Views and 2DGS for Sparse View Surface Reconstruction}**|Younghyun Noh et.al.|[2610.04203](http://arxiv.org/abs/2610.04203)|N/A|
-|**2026-10-03**|**CellSplat4D: PSF-Aware 4D Gaussian Splatting for Sparse Robotic Live-Cell Imaging**|Yingda Tao et.al.|[2610.04199](http://arxiv.org/abs/2610.04199)|N/A|
-|**2026-10-02**|**ManifoldSplat: Language-Guided Semantic Shape Editing of 3D Gaussian Head Avatars**|Antonio Canela et.al.|[2610.03599](http://arxiv.org/abs/2610.03599)|N/A|
-|**2026-10-02**|**PocketSplat: Mobile Gaussian Reconstruction via World-Space Latent Allocatio**|Wenzhi Guo et.al.|[2610.03192](http://arxiv.org/abs/2610.03192)|N/A|
-|**2026-10-02**|**Budgeted-GS: Real-Time Large-Scale Gaussian Splatting via Factoring LOD**|Haipeng Wang et.al.|[2610.03162](http://arxiv.org/abs/2610.03162)|N/A|
 
