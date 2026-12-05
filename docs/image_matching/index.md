@@ -14,7 +14,7 @@ title: Image Matching
 
 ## Image Matching
 
-_Select paper in 2026.10.04 - 2026.12.02_
+_Select paper in 2026.10.05 - 2026.12.03_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -22,7 +22,7 @@ _Select paper in 2026.10.04 - 2026.12.02_
 |**2026-11-26**|**BRIEF Parameter Analysis and the Colour Extension for Texture Classification**|Qinhao Wu et.al.|[2611.36688](http://arxiv.org/abs/2611.36688)|N/A|
 |**2026-11-26**|**HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance**|Fedor Zolotarev et.al.|[2611.36112](http://arxiv.org/abs/2611.36112)|N/A|
 |**2026-11-22**|**Separating Action Allocation from Image Matching in Visual Token Routing**|Chenxi Wang et.al.|[2611.29477](http://arxiv.org/abs/2611.29477)|N/A|
-|**2026-11-05**|**USB Gym: A Gymnasium Testbed for Closed-Loop Ultrasound View Matching**|Thanapong Intharah et.al.|[2611.08352](http://arxiv.org/abs/2611.08352)|N/A|
+|**2026-12-03**|**USB Gym: A Gymnasium Testbed for Closed-Loop Ultrasound View Matching**|Thanapong Intharah et.al.|[2611.08352](http://arxiv.org/abs/2611.08352)|N/A|
 |**2026-11-03**|**Manifold Embedding of Deep Image Features for Image Matching via Neural Adjoint Maps**|Nafie El Amrani et.al.|[2611.05083](http://arxiv.org/abs/2611.05083)|N/A|
 |**2026-10-29**|**Luggage re-identification: A study of strategies towards a real-world application**|Quentin Dhôte et.al.|[2610.40643](http://arxiv.org/abs/2610.40643)|N/A|
 |**2026-10-29**|**Comprehensive empirical evaluation of feature extractors in computer vision**|Murat Isik et.al.|[2610.39551](http://arxiv.org/abs/2610.39551)|N/A|

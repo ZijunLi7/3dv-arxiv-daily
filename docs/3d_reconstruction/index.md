@@ -14,10 +14,15 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.04 - 2026.12.02_
+_Select paper in 2026.10.05 - 2026.12.03_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**RealRecon: Learning 3D Reconstruction on Real-World Data**|Nicolas von Lützow et.al.|[2612.06201](http://arxiv.org/abs/2612.06201)|N/A|
+|**2026-12-03**|**Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence**|Zijian Zhang et.al.|[2612.06016](http://arxiv.org/abs/2612.06016)|N/A|
+|**2026-12-03**|**WorldPrism: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification**|Hengyu Liu et.al.|[2612.04777](http://arxiv.org/abs/2612.04777)|N/A|
+|**2026-12-02**|**Memory Matters: A Diagnostic Memory Benchmark for Online 3D Reconstruction**|Zhipeng Du et.al.|[2612.04706](http://arxiv.org/abs/2612.04706)|N/A|
+|**2026-12-02**|**Automated 3D Damage Mapping of Historical Covered Timber Bridges Using Multi-View UAV Imagery**|Aser M. Eissa et.al.|[2612.04619](http://arxiv.org/abs/2612.04619)|N/A|
 |**2026-12-02**|**LoP3R: Long Sequence Panoramic 3D Reconstruction**|Mungyeom Kim et.al.|[2612.04356](http://arxiv.org/abs/2612.04356)|N/A|
 |**2026-12-02**|**ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait**|Liming Kuang et.al.|[2612.04350](http://arxiv.org/abs/2612.04350)|N/A|
 |**2026-12-02**|**Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation**|Yang Yi et.al.|[2612.04330](http://arxiv.org/abs/2612.04330)|N/A|
