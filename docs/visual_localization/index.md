@@ -14,10 +14,13 @@ title: Visual Localization
 
 ## Visual Localization
 
-_Select paper in 2026.10.06 - 2026.12.03_
+_Select paper in 2026.10.07 - 2026.12.04_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Zero-Shot Brain-to-Image Retrieval**|Ester Riccardi et.al.|[2612.07192](http://arxiv.org/abs/2612.07192)|N/A|
+|**2026-12-04**|**EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination**|Tianchen Deng et.al.|[2612.06921](http://arxiv.org/abs/2612.06921)|N/A|
+|**2026-12-03**|**OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM**|Jinyuan Guo et.al.|[2612.06509](http://arxiv.org/abs/2612.06509)|N/A|
 |**2026-12-03**|**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**|Gaia Borghi et.al.|[2612.06255](http://arxiv.org/abs/2612.06255)|N/A|
 |**2026-12-03**|**SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos**|Yuzheng Liu et.al.|[2612.05911](http://arxiv.org/abs/2612.05911)|N/A|
 |**2026-12-03**|**UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions**|Weisheng Gong et.al.|[2612.05393](http://arxiv.org/abs/2612.05393)|N/A|

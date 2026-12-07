@@ -14,10 +14,15 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.06 - 2026.12.03_
+_Select paper in 2026.10.07 - 2026.12.04_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Jaehyeok Kim et.al.|[2612.07983](http://arxiv.org/abs/2612.07983)|N/A|
+|**2026-12-04**|**Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies**|Xuefeng Jiang et.al.|[2612.07812](http://arxiv.org/abs/2612.07812)|N/A|
+|**2026-12-04**|**SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction**|Zheng Fang et.al.|[2612.07278](http://arxiv.org/abs/2612.07278)|N/A|
+|**2026-12-04**|**PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association**|Chi-Shiang Gau et.al.|[2612.06674](http://arxiv.org/abs/2612.06674)|N/A|
+|**2026-12-03**|**Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data**|Ramil Khafizov et.al.|[2612.06591](http://arxiv.org/abs/2612.06591)|N/A|
 |**2026-12-03**|**RealRecon: Learning 3D Reconstruction on Real-World Data**|Nicolas von Lützow et.al.|[2612.06201](http://arxiv.org/abs/2612.06201)|N/A|
 |**2026-12-03**|**Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence**|Zijian Zhang et.al.|[2612.06016](http://arxiv.org/abs/2612.06016)|N/A|
 |**2026-12-03**|**WorldPrism: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification**|Hengyu Liu et.al.|[2612.04777](http://arxiv.org/abs/2612.04777)|N/A|
@@ -157,8 +162,4 @@ _Select paper in 2026.10.06 - 2026.12.03_
 |**2026-10-08**|**Pose-Free Feed-Forward 3D Inpainting via Learnable Mask Attention and Support Token Refinement**|Jingyi Pan et.al.|[2610.11857](http://arxiv.org/abs/2610.11857)|N/A|
 |**2026-10-08**|**VGGTWorld-VLA: Intent-Conditioned 3D World Evolution for Autonomous Driving**|Zhaoyang Liu et.al.|[2610.11161](http://arxiv.org/abs/2610.11161)|N/A|
 |**2026-10-07**|**Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies**|Yihan Li et.al.|[2610.10479](http://arxiv.org/abs/2610.10479)|N/A|
-|**2026-10-06**|**StyleFields: Multi-Scale AdaIN-Modulated Implicit SDFs for Coarse-to-Fine 3D Shape Reconstruction and Editing**|Ehsan Garaaghaji et.al.|[2610.09200](http://arxiv.org/abs/2610.09200)|N/A|
-|**2026-10-06**|**S2Tok: Streaming 3D Gaussian Reconstruction with Persistent Spatial Tokens**|Fang Li et.al.|[2610.08978](http://arxiv.org/abs/2610.08978)|N/A|
-|**2026-10-06**|**Revar3r: gauge-aware perturbation uncertainty for feed-forward 3d reconstruction**|Sammam Mahdi et.al.|[2610.07883](http://arxiv.org/abs/2610.07883)|N/A|
-|**2026-10-06**|**Image-Space Refraction Correction for Underwater 3D Reconstruction: Warping Flat-Port Views into Pinhole Perspective**|Chelim Lim et.al.|[2610.07788](http://arxiv.org/abs/2610.07788)|N/A|
 
