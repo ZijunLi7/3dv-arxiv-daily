@@ -14,10 +14,16 @@ title: Visual Localization
 
 ## Visual Localization
 
-_Select paper in 2026.10.07 - 2026.12.04_
+_Select paper in 2026.10.08 - 2026.12.07_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255](http://arxiv.org/abs/2612.11255)|N/A|
+|**2026-12-07**|**TSDF Surface Verification in Stereo SLAM**|Artemii Mavlitov et.al.|[2612.11133](http://arxiv.org/abs/2612.11133)|N/A|
+|**2026-12-07**|**Refining Noisy Textual Modifiers for Cultural Heritage Composed Image Retrieval with Multimodal Large Language Models**|Fan Xu et.al.|[2612.11049](http://arxiv.org/abs/2612.11049)|N/A|
+|**2026-12-07**|**ROLLER: Unlocking 3D SLAM for Underwater Robots with a Rotating Forward Looking Sonar**|Simon Archieri et.al.|[2612.10819](http://arxiv.org/abs/2612.10819)|N/A|
+|**2026-12-06**|**Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation**|Azwad Raza Chowdhury et.al.|[2612.09360](http://arxiv.org/abs/2612.09360)|N/A|
+|**2026-12-05**|**Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval**|Xuhang Lou et.al.|[2612.08640](http://arxiv.org/abs/2612.08640)|N/A|
 |**2026-12-04**|**Zero-Shot Brain-to-Image Retrieval**|Ester Riccardi et.al.|[2612.07192](http://arxiv.org/abs/2612.07192)|N/A|
 |**2026-12-04**|**EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination**|Tianchen Deng et.al.|[2612.06921](http://arxiv.org/abs/2612.06921)|N/A|
 |**2026-12-03**|**OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM**|Jinyuan Guo et.al.|[2612.06509](http://arxiv.org/abs/2612.06509)|N/A|
@@ -136,7 +142,4 @@ _Select paper in 2026.10.07 - 2026.12.04_
 |**2026-10-08**|**Learning Which Correspondences to Trust: Confidence-Weighted Event-Camera Localization in LiDAR Maps**|Panagiotis Kiousis et.al.|[2610.11967](http://arxiv.org/abs/2610.11967)|N/A|
 |**2026-10-08**|**RAGNAROK: Radar-Aided Gravity-Normalized Alignment for Robust Open Keyframe-based Radar-Visual-Kinematic-Inertial SLAM**|Hanjun Kim et.al.|[2610.11531](http://arxiv.org/abs/2610.11531)|N/A|
 |**2026-10-08**|**SatFix: Absolute Visual Localization of UAVs in Satellite Maps from a Single Oblique Image**|Jiarui Zeng et.al.|[2610.11049](http://arxiv.org/abs/2610.11049)|N/A|
-|**2026-10-07**|**Region-Aware CLS Token Augmentation for Fine-Grained Image Retrieval**|Ian de Holanda Cavalcanti Bezerra et.al.|[2610.10991](http://arxiv.org/abs/2610.10991)|N/A|
-|**2026-10-07**|**Towards Accurate End-Effector Localization for UMI-Style Robotic Manipulation Teaching**|Junjie Zhang et.al.|[2610.09857](http://arxiv.org/abs/2610.09857)|N/A|
-|**2026-10-07**|**Fast and Robust Teach-and-Repeat Navigation Using MixVPR Visual Place Recognition***|Václav Truhlařík et.al.|[2610.09631](http://arxiv.org/abs/2610.09631)|N/A|
 

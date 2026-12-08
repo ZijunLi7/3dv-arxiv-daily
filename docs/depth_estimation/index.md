@@ -14,10 +14,15 @@ title: Depth Estimation
 
 ## Depth Estimation
 
-_Select paper in 2026.10.07 - 2026.12.04_
+_Select paper in 2026.10.08 - 2026.12.07_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**MonoManiac: A Discriminative Method for Flying-Pixel-Free Monocular Metric Geometry Estimation Without Compromising Surface Smoothness**|Alexandre Olech et.al.|[2612.11021](http://arxiv.org/abs/2612.11021)|N/A|
+|**2026-12-06**|**RePDepth: Redesigning Lightweight Monocular Depth Estimation Beyond Straightforward Scaling**|Kai Yin et.al.|[2612.10082](http://arxiv.org/abs/2612.10082)|N/A|
+|**2026-12-05**|**Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter**|Yasin Hasanpoor et.al.|[2612.09237](http://arxiv.org/abs/2612.09237)|N/A|
+|**2026-12-05**|**Geometry-Aware Token Reduction for Zero-Shot Monocular Depth Estimation**|Jakub Gregorek et.al.|[2612.09212](http://arxiv.org/abs/2612.09212)|N/A|
+|**2026-12-04**|**RoomActor: Metric Human Motion from a Single Photograph and a Sentence**|Jingong Chen et.al.|[2612.08348](http://arxiv.org/abs/2612.08348)|N/A|
 |**2026-12-04**|**Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies**|Xuefeng Jiang et.al.|[2612.07812](http://arxiv.org/abs/2612.07812)|N/A|
 |**2026-12-02**|**H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry**|Kaiwen Wang et.al.|[2612.03132](http://arxiv.org/abs/2612.03132)|N/A|
 |**2026-12-01**|**$\mathbf{D^4}$ : Dense Depth from Differential Defocus**|Tianao Li et.al.|[2612.02375](http://arxiv.org/abs/2612.02375)|N/A|

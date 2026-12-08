@@ -14,10 +14,20 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.07 - 2026.12.04_
+_Select paper in 2026.10.08 - 2026.12.07_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image**|Tianyi Zhang et.al.|[2612.11034](http://arxiv.org/abs/2612.11034)|N/A|
+|**2026-12-07**|**Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction**|Cheng Wan et.al.|[2612.10899](http://arxiv.org/abs/2612.10899)|N/A|
+|**2026-12-07**|**ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies**|Yuanhong Zheng et.al.|[2612.10888](http://arxiv.org/abs/2612.10888)|N/A|
+|**2026-12-07**|**Structure-from-Motion by Looping a Feedforward Transformer**|Linfei Pan et.al.|[2612.10865](http://arxiv.org/abs/2612.10865)|N/A|
+|**2026-12-07**|**T-LRM: teporal-aware LRM for multi-view dynamic scene reconstruction**|Jiahao Wu et.al.|[2612.10215](http://arxiv.org/abs/2612.10215)|N/A|
+|**2026-12-07**|**Light Shouldn't Distort Geometry in Feed-Forward 3D Reconstruction**|Chanyoung Kim et.al.|[2612.10200](http://arxiv.org/abs/2612.10200)|N/A|
+|**2026-12-06**|**Catching and Repairing Parallax Blindness in Feed-Forward 3D Reconstruction**|Ömer Bıçakcıoğlu et.al.|[2612.10095](http://arxiv.org/abs/2612.10095)|N/A|
+|**2026-12-06**|**Uncertainty-Aware 3D Reconstruction of Planetary Surfaces from Descent-Phase Imagery**|Melonie de Almeida et.al.|[2612.09997](http://arxiv.org/abs/2612.09997)|N/A|
+|**2026-12-06**|**A Crop Is a Camera Change: Auditing Preprocessing-Induced Geometry Drift in Feed-Forward 3D Reconstruction**|Tingshuo Zhang et.al.|[2612.09540](http://arxiv.org/abs/2612.09540)|N/A|
+|**2026-12-06**|**ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction**|Tianchi Luan et.al.|[2612.09524](http://arxiv.org/abs/2612.09524)|N/A|
 |**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Jaehyeok Kim et.al.|[2612.07983](http://arxiv.org/abs/2612.07983)|N/A|
 |**2026-12-04**|**Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies**|Xuefeng Jiang et.al.|[2612.07812](http://arxiv.org/abs/2612.07812)|N/A|
 |**2026-12-04**|**SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction**|Zheng Fang et.al.|[2612.07278](http://arxiv.org/abs/2612.07278)|N/A|
@@ -161,5 +171,4 @@ _Select paper in 2026.10.07 - 2026.12.04_
 |**2026-10-08**|**Slot3R: Set-Associative Spatial Memory for Streaming 3D Reconstruction**|Xiyuan Zhang et.al.|[2610.12282](http://arxiv.org/abs/2610.12282)|N/A|
 |**2026-10-08**|**Pose-Free Feed-Forward 3D Inpainting via Learnable Mask Attention and Support Token Refinement**|Jingyi Pan et.al.|[2610.11857](http://arxiv.org/abs/2610.11857)|N/A|
 |**2026-10-08**|**VGGTWorld-VLA: Intent-Conditioned 3D World Evolution for Autonomous Driving**|Zhaoyang Liu et.al.|[2610.11161](http://arxiv.org/abs/2610.11161)|N/A|
-|**2026-10-07**|**Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies**|Yihan Li et.al.|[2610.10479](http://arxiv.org/abs/2610.10479)|N/A|
 
