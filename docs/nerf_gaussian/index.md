@@ -14,10 +14,15 @@ title: NeRF & Gaussian
 
 ## NeRF & Gaussian
 
-_Select paper in 2026.10.08 - 2026.12.07_
+_Select paper in 2026.10.09 - 2026.12.08_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496](http://arxiv.org/abs/2612.13496)|N/A|
+|**2026-12-08**|**Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting**|Zijia Dai et.al.|[2612.12859](http://arxiv.org/abs/2612.12859)|N/A|
+|**2026-12-08**|**GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting**|Dongwei Ye et.al.|[2612.12680](http://arxiv.org/abs/2612.12680)|N/A|
+|**2026-12-08**|**DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting**|Boyu He et.al.|[2612.12538](http://arxiv.org/abs/2612.12538)|N/A|
+|**2026-12-08**|**Grassmannian Splatting 2: A Needle Tracker Based on $\Gr(2,4)$ Geometric Rendering**|Shantanu Dave et.al.|[2612.12248](http://arxiv.org/abs/2612.12248)|N/A|
 |**2026-12-07**|**Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy**|Van Bang Nguyen et.al.|[2612.11546](http://arxiv.org/abs/2612.11546)|N/A|
 |**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255](http://arxiv.org/abs/2612.11255)|N/A|
 |**2026-12-07**|**VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting**|Yuru Xiao et.al.|[2612.10951](http://arxiv.org/abs/2612.10951)|N/A|
@@ -249,10 +254,4 @@ _Select paper in 2026.10.08 - 2026.12.07_
 |**2026-10-09**|**NovaSplat: Model-Free 6D Object Pose Estimation via 3D Gaussian Splatting Onboarding and Refinement**|Georgios Floros et.al.|[2610.13309](http://arxiv.org/abs/2610.13309)|N/A|
 |**2026-10-09**|**CompactSplat: Spatially Adaptive Gaussian Distribution for Feedforward Scene Reconstruction**|Bing He et.al.|[2610.13177](http://arxiv.org/abs/2610.13177)|N/A|
 |**2026-10-09**|**Measurable Semantic 3D Gaussian Splatting with Joint Region and Depth Supervision for Interactive Building Inspection**|Yi Zhang et.al.|[2610.13143](http://arxiv.org/abs/2610.13143)|N/A|
-|**2026-10-08**|**2DGS-Planner: Rasterization-based Path Planning in 2D Gaussian Splatting Map**|Jiwon Park et.al.|[2610.11752](http://arxiv.org/abs/2610.11752)|N/A|
-|**2026-10-08**|**PAM-ToD: Plug-and-Play Appearance Modeling for Cross-Time-of-Day 3D Gaussian Splatting**|Kota Shimomura et.al.|[2610.11572](http://arxiv.org/abs/2610.11572)|N/A|
-|**2026-10-08**|**OX-NeRF: 3D X-ray Tomography Reconstruction from Sparse Views Using Implicit Neural Representation**|Thomas Welsch et.al.|[2610.11547](http://arxiv.org/abs/2610.11547)|N/A|
-|**2026-10-08**|**FlyMark: Training-Free Invisible Watermarking of 3D Gaussian Splatting via a Fruit Fly Connectome**|Ziyuan Luo et.al.|[2610.11364](http://arxiv.org/abs/2610.11364)|N/A|
-|**2026-10-08**|**3DTexMOR: 3D Gaussian Multi-Object Removal via Texture-Space Inpainting**|Kunxin Guang et.al.|[2610.11198](http://arxiv.org/abs/2610.11198)|N/A|
-|**2026-10-08**|**Gaussian Density Splatting Network**|Miao Shang et.al.|[2610.10396](http://arxiv.org/abs/2610.10396)|N/A|
 

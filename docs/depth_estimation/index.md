@@ -14,10 +14,12 @@ title: Depth Estimation
 
 ## Depth Estimation
 
-_Select paper in 2026.10.08 - 2026.12.07_
+_Select paper in 2026.10.09 - 2026.12.08_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**|Bihui Yin et.al.|[2612.12606](http://arxiv.org/abs/2612.12606)|N/A|
+|**2026-12-07**|**Defocus-Informed Monocular Metric Depth Estimation with a Large-Scale Light-Field Dataset**|Bhuvanesh Murali et.al.|[2612.12140](http://arxiv.org/abs/2612.12140)|N/A|
 |**2026-12-07**|**MonoManiac: A Discriminative Method for Flying-Pixel-Free Monocular Metric Geometry Estimation Without Compromising Surface Smoothness**|Alexandre Olech et.al.|[2612.11021](http://arxiv.org/abs/2612.11021)|N/A|
 |**2026-12-06**|**RePDepth: Redesigning Lightweight Monocular Depth Estimation Beyond Straightforward Scaling**|Kai Yin et.al.|[2612.10082](http://arxiv.org/abs/2612.10082)|N/A|
 |**2026-12-05**|**Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter**|Yasin Hasanpoor et.al.|[2612.09237](http://arxiv.org/abs/2612.09237)|N/A|

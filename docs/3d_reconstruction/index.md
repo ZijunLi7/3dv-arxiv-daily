@@ -14,10 +14,13 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.08 - 2026.12.07_
+_Select paper in 2026.10.09 - 2026.12.08_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**VGGT- $Δ$ : 3D Change Detection Made Easy**|Elías Masquil et.al.|[2612.12912](http://arxiv.org/abs/2612.12912)|N/A|
+|**2026-12-07**|**TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction**|Yichuan Deng et.al.|[2612.12180](http://arxiv.org/abs/2612.12180)|N/A|
+|**2026-12-07**|**SAM 4D: Temporally Coherent Online Object Reconstruction**|Artur Jesslen et.al.|[2612.12129](http://arxiv.org/abs/2612.12129)|N/A|
 |**2026-12-07**|**VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image**|Tianyi Zhang et.al.|[2612.11034](http://arxiv.org/abs/2612.11034)|N/A|
 |**2026-12-07**|**Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction**|Cheng Wan et.al.|[2612.10899](http://arxiv.org/abs/2612.10899)|N/A|
 |**2026-12-07**|**ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies**|Yuanhong Zheng et.al.|[2612.10888](http://arxiv.org/abs/2612.10888)|N/A|
@@ -166,9 +169,4 @@ _Select paper in 2026.10.08 - 2026.12.07_
 |**2026-10-10**|**Align-VAE: Aligning Attention and Geometry in VecSet VAEs for 3D Reconstruction**|Huaizhi Qu et.al.|[2610.14734](http://arxiv.org/abs/2610.14734)|N/A|
 |**2026-10-10**|**PURE: Refining Feed-forward 3D Reconstruction with Unlabeled Post-training**|Yaolong Zhu et.al.|[2610.14698](http://arxiv.org/abs/2610.14698)|N/A|
 |**2026-10-09**|**PhysForge: Material-Controllable 3D Reconstruction with Separable Components**|Yuchen Wang et.al.|[2610.13681](http://arxiv.org/abs/2610.13681)|N/A|
-|**2026-10-08**|**Domain Adaptation of SAM 2.1 for Building-Component Segmentation in Image-Based 3D Reconstruction**|Ehsan Agha Ebrahimi et.al.|[2610.12786](http://arxiv.org/abs/2610.12786)|N/A|
-|**2026-10-08**|**Zebra3D: Efficient Hybrid Foundation Models For Scalable 3D Reconstruction**|Utkarsh Saxena et.al.|[2610.12727](http://arxiv.org/abs/2610.12727)|N/A|
-|**2026-10-08**|**Slot3R: Set-Associative Spatial Memory for Streaming 3D Reconstruction**|Xiyuan Zhang et.al.|[2610.12282](http://arxiv.org/abs/2610.12282)|N/A|
-|**2026-10-08**|**Pose-Free Feed-Forward 3D Inpainting via Learnable Mask Attention and Support Token Refinement**|Jingyi Pan et.al.|[2610.11857](http://arxiv.org/abs/2610.11857)|N/A|
-|**2026-10-08**|**VGGTWorld-VLA: Intent-Conditioned 3D World Evolution for Autonomous Driving**|Zhaoyang Liu et.al.|[2610.11161](http://arxiv.org/abs/2610.11161)|N/A|
 
