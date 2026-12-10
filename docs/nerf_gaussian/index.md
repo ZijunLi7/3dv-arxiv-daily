@@ -14,11 +14,16 @@ title: NeRF & Gaussian
 
 ## NeRF & Gaussian
 
-_Select paper in 2026.10.09 - 2026.12.08_
+_Select paper in 2026.10.10 - 2026.12.09_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-08**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496](http://arxiv.org/abs/2612.13496)|N/A|
+|**2026-12-09**|**Conformal Uncertainty Calibration for 3D Gaussian Splatting**|Melis Ocal et.al.|[2612.15426](http://arxiv.org/abs/2612.15426)|N/A|
+|**2026-12-09**|**Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping**|Yue Li et.al.|[2612.15166](http://arxiv.org/abs/2612.15166)|N/A|
+|**2026-12-09**|**DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting**|Valerio Spagnoli et.al.|[2612.14840](http://arxiv.org/abs/2612.14840)|N/A|
+|**2026-12-09**|**PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars**|Zhaoxin Shi et.al.|[2612.14184](http://arxiv.org/abs/2612.14184)|N/A|
+|**2026-12-08**|**2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling**|Gaocheng Zhang et.al.|[2612.13794](http://arxiv.org/abs/2612.13794)|N/A|
+|**2026-12-09**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496](http://arxiv.org/abs/2612.13496)|N/A|
 |**2026-12-08**|**Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting**|Zijia Dai et.al.|[2612.12859](http://arxiv.org/abs/2612.12859)|N/A|
 |**2026-12-08**|**GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting**|Dongwei Ye et.al.|[2612.12680](http://arxiv.org/abs/2612.12680)|N/A|
 |**2026-12-08**|**DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting**|Boyu He et.al.|[2612.12538](http://arxiv.org/abs/2612.12538)|N/A|
@@ -247,11 +252,4 @@ _Select paper in 2026.10.09 - 2026.12.08_
 |**2026-10-12**|**DIGS: Distribution-Informed Gaussian Splatting for Training-Free Open-Vocabulary 3D Segmentation**|Zhifan Zeng et.al.|[2610.16177](http://arxiv.org/abs/2610.16177)|N/A|
 |**2026-10-10**|**AD-GS: Anatomical Density-guided 3D Gaussian Splatting for Sparse-View Dental CBCT Reconstruction**|Zonglin Li et.al.|[2610.14963](http://arxiv.org/abs/2610.14963)|N/A|
 |**2026-10-10**|**TETRIS-4DGS: Efficient Post-Training Compression of 4D Gaussian Splatting**|Chengzhen Wu et.al.|[2610.14663](http://arxiv.org/abs/2610.14663)|N/A|
-|**2026-10-09**|**Make It Flow: Animating Water in 3D Gaussian Splatting Scenes**|Kjell Keune et.al.|[2610.13860](http://arxiv.org/abs/2610.13860)|N/A|
-|**2026-10-09**|**Gaussian Splatting with Reflections Guided by What is Seen**|Yiming Liang et.al.|[2610.13757](http://arxiv.org/abs/2610.13757)|N/A|
-|**2026-10-09**|**SplatQ: Interaction-Aware Pruning of 3D Gaussian Splatting via Quadratic Selection**|Hongbin Ye et.al.|[2610.13503](http://arxiv.org/abs/2610.13503)|N/A|
-|**2026-10-09**|**A Hybrid and Hierarchical Ray Tracing Method for Efficient 3D Gaussian Rendering**|Tiancheng Zhao et.al.|[2610.13498](http://arxiv.org/abs/2610.13498)|N/A|
-|**2026-10-09**|**NovaSplat: Model-Free 6D Object Pose Estimation via 3D Gaussian Splatting Onboarding and Refinement**|Georgios Floros et.al.|[2610.13309](http://arxiv.org/abs/2610.13309)|N/A|
-|**2026-10-09**|**CompactSplat: Spatially Adaptive Gaussian Distribution for Feedforward Scene Reconstruction**|Bing He et.al.|[2610.13177](http://arxiv.org/abs/2610.13177)|N/A|
-|**2026-10-09**|**Measurable Semantic 3D Gaussian Splatting with Joint Region and Depth Supervision for Interactive Building Inspection**|Yi Zhang et.al.|[2610.13143](http://arxiv.org/abs/2610.13143)|N/A|
 

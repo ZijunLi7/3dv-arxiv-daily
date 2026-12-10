@@ -14,10 +14,14 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.09 - 2026.12.08_
+_Select paper in 2026.10.10 - 2026.12.09_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction**|Haoxuan Li et.al.|[2612.15179](http://arxiv.org/abs/2612.15179)|N/A|
+|**2026-12-09**|**Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos**|Jingrui Ye et.al.|[2612.14568](http://arxiv.org/abs/2612.14568)|N/A|
+|**2026-12-09**|**Pictorial Bias in Two-View Feed-Forward 3D Reconstruction**|Yuhe Hu et.al.|[2612.14400](http://arxiv.org/abs/2612.14400)|N/A|
+|**2026-12-09**|**Geometric quality assessment of 3D-printed concrete using structure from motion point clouds**|Honghui Du et.al.|[2612.14292](http://arxiv.org/abs/2612.14292)|N/A|
 |**2026-12-08**|**VGGT- $Δ$ : 3D Change Detection Made Easy**|Elías Masquil et.al.|[2612.12912](http://arxiv.org/abs/2612.12912)|N/A|
 |**2026-12-07**|**TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction**|Yichuan Deng et.al.|[2612.12180](http://arxiv.org/abs/2612.12180)|N/A|
 |**2026-12-07**|**SAM 4D: Temporally Coherent Online Object Reconstruction**|Artur Jesslen et.al.|[2612.12129](http://arxiv.org/abs/2612.12129)|N/A|
@@ -168,5 +172,4 @@ _Select paper in 2026.10.09 - 2026.12.08_
 |**2026-10-11**|**Sharper Frames, Worse Rooms: Viewpoint Coverage Dominates Image Quality in Feed-Forward 3D Reconstruction**|Alibek Dadajonov et.al.|[2610.15854](http://arxiv.org/abs/2610.15854)|N/A|
 |**2026-10-10**|**Align-VAE: Aligning Attention and Geometry in VecSet VAEs for 3D Reconstruction**|Huaizhi Qu et.al.|[2610.14734](http://arxiv.org/abs/2610.14734)|N/A|
 |**2026-10-10**|**PURE: Refining Feed-forward 3D Reconstruction with Unlabeled Post-training**|Yaolong Zhu et.al.|[2610.14698](http://arxiv.org/abs/2610.14698)|N/A|
-|**2026-10-09**|**PhysForge: Material-Controllable 3D Reconstruction with Separable Components**|Yuchen Wang et.al.|[2610.13681](http://arxiv.org/abs/2610.13681)|N/A|
 
