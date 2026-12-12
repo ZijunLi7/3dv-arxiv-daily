@@ -1,4 +1,4 @@
-## Select paper in 2026.10.11 - 2026.12.10
+## Select paper in 2026.10.12 - 2026.12.10
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -169,9 +169,8 @@
 |**2026-10-12**|**BAT3R: Robust Online 3D Reconstruction with Bayesian Adaptive State Updates**|Lijian Li et.al.|[2610.16330](http://arxiv.org/abs/2610.16330)|N/A|
 |**2026-10-12**|**FlowVLA: Enabling World Dynamics Understanding through Pluggable 3D Flow Learning**|Junhyeong Go et.al.|[2610.16160](http://arxiv.org/abs/2610.16160)|N/A|
 |**2026-10-12**|**Geometry-Guided Semantic Reconstruction for 3D Instance Segmentation**|Yuanhao Su et.al.|[2610.16122](http://arxiv.org/abs/2610.16122)|N/A|
-|**2026-10-11**|**Sharper Frames, Worse Rooms: Viewpoint Coverage Dominates Image Quality in Feed-Forward 3D Reconstruction**|Alibek Dadajonov et.al.|[2610.15854](http://arxiv.org/abs/2610.15854)|N/A|
 
-<p align=right>(<a href=#select-paper-in-20261011---20261210>back to top</a>)</p>
+<p align=right>(<a href=#select-paper-in-20261012---20261210>back to top</a>)</p>
 
 ## Depth Estimation
 
@@ -250,10 +249,9 @@
 |**2026-10-17**|**SAP-Depth: Scene-Adaptive Probability Framework for Self-Supervised Monocular Depth Estimation**|Bowen He et.al.|[2610.24506](http://arxiv.org/abs/2610.24506)|N/A|
 |**2026-10-16**|**Learning to Discriminate Scene Structures Makes Self-Supervised Depth Learning Scalable**|Mengtan Zhang et.al.|[2610.23600](http://arxiv.org/abs/2610.23600)|N/A|
 |**2026-10-12**|**The Midas Touch for Metric Depth: Interpretable Metricization for Generalizable Depth Perception**|Mengtan Zhang et.al.|[2610.16749](http://arxiv.org/abs/2610.16749)|N/A|
-|**2026-10-11**|**Harnessing SPAD Noise: Test-Time Gated Attention for Indoor Depth Estimation**|Yiquan Gao et.al.|[2610.15431](http://arxiv.org/abs/2610.15431)|N/A|
 |**2026-10-18**|**GeoBridge: Evolving Transferable Decoder Topologies for Geometric Vision**|Rui Wang et.al.|[2610.15280](http://arxiv.org/abs/2610.15280)|N/A|
 
-<p align=right>(<a href=#select-paper-in-20261011---20261210>back to top</a>)</p>
+<p align=right>(<a href=#select-paper-in-20261012---20261210>back to top</a>)</p>
 
 ## Visual Localization
 
@@ -381,7 +379,7 @@
 |**2026-10-12**|**All-St3R SLAM: Real-time RGB Dynamic SLAM with Pixel-wise Motion Masking**|Yewon Kim et.al.|[2610.16143](http://arxiv.org/abs/2610.16143)|N/A|
 |**2026-10-12**|**Removing the Compute Bottleneck for Event-based Visual Place Recognition with Spiking Neural Networks**|Somayeh Hussaini et.al.|[2610.16022](http://arxiv.org/abs/2610.16022)|N/A|
 
-<p align=right>(<a href=#select-paper-in-20261011---20261210>back to top</a>)</p>
+<p align=right>(<a href=#select-paper-in-20261012---20261210>back to top</a>)</p>
 
 ## Image Matching
 
@@ -405,7 +403,7 @@
 |**2026-10-16**|**DinoMUSE: A DINOv2-guided Framework for Unsupervised Lateral Motion Estimation in Ultrasound Elastography**|Xiyao Meng et.al.|[2610.24020](http://arxiv.org/abs/2610.24020)|N/A|
 |**2026-10-12**|**The Value of Being Wrong: Self-Mined Visual In-Context Learning from Errors**|Shu Zhao et.al.|[2610.16977](http://arxiv.org/abs/2610.16977)|N/A|
 
-<p align=right>(<a href=#select-paper-in-20261011---20261210>back to top</a>)</p>
+<p align=right>(<a href=#select-paper-in-20261012---20261210>back to top</a>)</p>
 
 ## NeRF & Gaussian
 
@@ -652,7 +650,7 @@
 |**2026-10-12**|**3D Gaussian Splatting for Fine-grained Urban Scene Reconstruction via Semantic-guided Density Control and Loss Design**|Yueling Liao et.al.|[2610.16292](http://arxiv.org/abs/2610.16292)|N/A|
 |**2026-10-12**|**DIGS: Distribution-Informed Gaussian Splatting for Training-Free Open-Vocabulary 3D Segmentation**|Zhifan Zeng et.al.|[2610.16177](http://arxiv.org/abs/2610.16177)|N/A|
 
-<p align=right>(<a href=#select-paper-in-20261011---20261210>back to top</a>)</p>
+<p align=right>(<a href=#select-paper-in-20261012---20261210>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors

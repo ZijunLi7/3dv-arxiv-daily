@@ -14,7 +14,7 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.11 - 2026.12.10_
+_Select paper in 2026.10.12 - 2026.12.10_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -173,5 +173,4 @@ _Select paper in 2026.10.11 - 2026.12.10_
 |**2026-10-12**|**BAT3R: Robust Online 3D Reconstruction with Bayesian Adaptive State Updates**|Lijian Li et.al.|[2610.16330](http://arxiv.org/abs/2610.16330)|N/A|
 |**2026-10-12**|**FlowVLA: Enabling World Dynamics Understanding through Pluggable 3D Flow Learning**|Junhyeong Go et.al.|[2610.16160](http://arxiv.org/abs/2610.16160)|N/A|
 |**2026-10-12**|**Geometry-Guided Semantic Reconstruction for 3D Instance Segmentation**|Yuanhao Su et.al.|[2610.16122](http://arxiv.org/abs/2610.16122)|N/A|
-|**2026-10-11**|**Sharper Frames, Worse Rooms: Viewpoint Coverage Dominates Image Quality in Feed-Forward 3D Reconstruction**|Alibek Dadajonov et.al.|[2610.15854](http://arxiv.org/abs/2610.15854)|N/A|
 
