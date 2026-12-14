@@ -14,13 +14,16 @@ title: NeRF & Gaussian
 
 ## NeRF & Gaussian
 
-_Select paper in 2026.10.13 - 2026.12.10_
+_Select paper in 2026.10.14 - 2026.12.11_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting**|Kaimin Liao et.al.|[2612.18122](http://arxiv.org/abs/2612.18122)|N/A|
+|**2026-12-11**|**3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction**|Janghyun Kim et.al.|[2612.18033](http://arxiv.org/abs/2612.18033)|N/A|
+|**2026-12-11**|**Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting**|Mahmoud Chick Zaouali et.al.|[2612.17828](http://arxiv.org/abs/2612.17828)|N/A|
 |**2026-12-10**|**Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval**|Honggyu An et.al.|[2612.17335](http://arxiv.org/abs/2612.17335)|N/A|
 |**2026-12-10**|**MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing**|Bainian Liu et.al.|[2612.16948](http://arxiv.org/abs/2612.16948)|N/A|
-|**2026-12-10**|**SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes**|Bingzhi Fan et.al.|[2612.16913](http://arxiv.org/abs/2612.16913)|N/A|
+|**2026-12-11**|**SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes**|Bingzhi Fan et.al.|[2612.16913](http://arxiv.org/abs/2612.16913)|N/A|
 |**2026-12-10**|**TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video**|Guoqing Zheng et.al.|[2612.16838](http://arxiv.org/abs/2612.16838)|N/A|
 |**2026-12-10**|**Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting**|Peiqi Wang et.al.|[2612.16687](http://arxiv.org/abs/2612.16687)|N/A|
 |**2026-12-10**|**LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction**|Kaiyu Guo et.al.|[2612.16541](http://arxiv.org/abs/2612.16541)|N/A|
@@ -252,8 +255,4 @@ _Select paper in 2026.10.13 - 2026.12.10_
 |**2026-10-14**|**VisibilitySplat: Ray-Traced Occlusion for Relighting with 3D Gaussian Splatting**|Sven Kluge et.al.|[2610.19847](http://arxiv.org/abs/2610.19847)|N/A|
 |**2026-10-15**|**GS-PRM: Gaussian Visual Roadmap for Image-Goal Navigation**|Ashraf Siddique et.al.|[2610.19541](http://arxiv.org/abs/2610.19541)|N/A|
 |**2026-10-14**|**RDCompGS: Rate-Distortion Optimization for Compression of 3D Gaussian Splatting with Image Codecs**|Huiping Ren et.al.|[2610.19538](http://arxiv.org/abs/2610.19538)|N/A|
-|**2026-10-13**|**DoReMe: Dual optimization of Reconstruction and Motion estimation for self-navigated free-breathing abdominal MRI using Gaussian Splatting**|Majd Helo et.al.|[2610.19120](http://arxiv.org/abs/2610.19120)|N/A|
-|**2026-10-13**|**PUGS: Physics-Guided Uncertainty Modeling for Underwater Dynamic 3D Gaussian Splatting**|Tingjun Li et.al.|[2610.17936](http://arxiv.org/abs/2610.17936)|N/A|
-|**2026-10-13**|**PLEDGE: Progressive Lossy Error-Bounded Compression of 3D Gaussian Splatting**|Mingze Xia et.al.|[2610.17605](http://arxiv.org/abs/2610.17605)|N/A|
-|**2026-10-13**|**Gaussian Splatting for Real-Time Scene Reconstruction: Methods, Systems, and Trade-offs**|Ashim Dahal et.al.|[2610.17513](http://arxiv.org/abs/2610.17513)|N/A|
 
