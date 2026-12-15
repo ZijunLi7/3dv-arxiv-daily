@@ -14,10 +14,14 @@ title: Visual Localization
 
 ## Visual Localization
 
-_Select paper in 2026.10.15 - 2026.12.11_
+_Select paper in 2026.10.15 - 2026.12.14_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces**|Patrick Poirson et.al.|[2612.22649](http://arxiv.org/abs/2612.22649)|N/A|
+|**2026-12-13**|**Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation**|Snehal Singh Tomar et.al.|[2612.20326](http://arxiv.org/abs/2612.20326)|N/A|
+|**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983](http://arxiv.org/abs/2612.19983)|N/A|
+|**2026-12-12**|**Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting**|Zhaopeng Ma et.al.|[2612.19778](http://arxiv.org/abs/2612.19778)|N/A|
 |**2026-12-11**|**Uncertainty-Guided Path Planning for Robust Underwater Localization**|Zibin Lin et.al.|[2612.18633](http://arxiv.org/abs/2612.18633)|N/A|
 |**2026-12-09**|**SEAL: A Single-Event Architecture for In-Sensor Visual Localization**|Ryan Hou et.al.|[2612.14425](http://arxiv.org/abs/2612.14425)|N/A|
 |**2026-12-09**|**SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM**|Chungjae Choe et.al.|[2612.14392](http://arxiv.org/abs/2612.14392)|N/A|

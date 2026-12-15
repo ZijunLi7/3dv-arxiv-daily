@@ -14,10 +14,20 @@ title: NeRF & Gaussian
 
 ## NeRF & Gaussian
 
-_Select paper in 2026.10.15 - 2026.12.11_
+_Select paper in 2026.10.15 - 2026.12.14_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining**|Yuhan Chen et.al.|[2612.22742](http://arxiv.org/abs/2612.22742)|N/A|
+|**2026-12-14**|**MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences**|Alessandro Verdiesen et.al.|[2612.22444](http://arxiv.org/abs/2612.22444)|N/A|
+|**2026-12-14**|**DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting**|Mahtab Dahaghin et.al.|[2612.22321](http://arxiv.org/abs/2612.22321)|N/A|
+|**2026-12-14**|**PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering**|Tao Cheng et.al.|[2612.22300](http://arxiv.org/abs/2612.22300)|N/A|
+|**2026-12-14**|**RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination**|Qinghua Zhang et.al.|[2612.21736](http://arxiv.org/abs/2612.21736)|N/A|
+|**2026-12-14**|**RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction**|Geunju Baek et.al.|[2612.21626](http://arxiv.org/abs/2612.21626)|N/A|
+|**2026-12-14**|**Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes**|Yunqi Gao et.al.|[2612.21437](http://arxiv.org/abs/2612.21437)|N/A|
+|**2026-12-14**|**Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification**|Yusong Qin et.al.|[2612.21400](http://arxiv.org/abs/2612.21400)|N/A|
+|**2026-12-14**|**CC-GS: Low-Memory 3D Gaussian Splatting Training via CPU-GPU Block-Wise Context Compositing**|Jian Xu et.al.|[2612.21286](http://arxiv.org/abs/2612.21286)|N/A|
+|**2026-12-14**|**SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation**|Badrinath Singhal et.al.|[2612.21270](http://arxiv.org/abs/2612.21270)|N/A|
 |**2026-12-11**|**Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting**|Kaimin Liao et.al.|[2612.18122](http://arxiv.org/abs/2612.18122)|N/A|
 |**2026-12-11**|**3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction**|Janghyun Kim et.al.|[2612.18033](http://arxiv.org/abs/2612.18033)|N/A|
 |**2026-12-11**|**Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting**|Mahmoud Chick Zaouali et.al.|[2612.17828](http://arxiv.org/abs/2612.17828)|N/A|

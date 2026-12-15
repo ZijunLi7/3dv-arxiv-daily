@@ -14,10 +14,14 @@ title: Depth Estimation
 
 ## Depth Estimation
 
-_Select paper in 2026.10.15 - 2026.12.11_
+_Select paper in 2026.10.15 - 2026.12.14_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**ADEPT: Robust Generative Depth Estimation from Any Depth Prompt**|Kun Wang et.al.|[2612.21774](http://arxiv.org/abs/2612.21774)|N/A|
+|**2026-12-14**|**OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching**|Jaemyeong Lee et.al.|[2612.21741](http://arxiv.org/abs/2612.21741)|N/A|
+|**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|Qiwei Wang et.al.|[2612.21135](http://arxiv.org/abs/2612.21135)|N/A|
+|**2026-12-12**|**Parallax: Monocular Depth Estimation with Decoder-Conditioned Scale-Space Detail Attention**|Lovejeet Matharu et.al.|[2612.20247](http://arxiv.org/abs/2612.20247)|N/A|
 |**2026-12-11**|**AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild**|Shuai Tang et.al.|[2612.18553](http://arxiv.org/abs/2612.18553)|N/A|
 |**2026-12-11**|**Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework**|Zarin Anjum Madhiha et.al.|[2612.18392](http://arxiv.org/abs/2612.18392)|N/A|
 |**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|N/A|
