@@ -14,10 +14,19 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.15 - 2026.12.14_
+_Select paper in 2026.10.16 - 2026.12.15_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation**|Kevin Sheridan et.al.|[2612.25124](http://arxiv.org/abs/2612.25124)|N/A|
+|**2026-12-15**|**JODY: Joint Dynamic Actor Graph and Scene Reconstruction**|Filippo Ghilotti et.al.|[2612.24861](http://arxiv.org/abs/2612.24861)|N/A|
+|**2026-12-15**|**Plann3r: Predicting Planning Costs Grounded in 3D**|Aditya Vadali et.al.|[2612.24826](http://arxiv.org/abs/2612.24826)|N/A|
+|**2026-12-15**|**On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery**|Chunyu Dou et.al.|[2612.24560](http://arxiv.org/abs/2612.24560)|N/A|
+|**2026-12-15**|**CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction**|Zhelun Shen et.al.|[2612.24299](http://arxiv.org/abs/2612.24299)|N/A|
+|**2026-12-15**|**StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos**|Zitong Huang et.al.|[2612.24275](http://arxiv.org/abs/2612.24275)|N/A|
+|**2026-12-15**|**UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body**|Dara Varam et.al.|[2612.24195](http://arxiv.org/abs/2612.24195)|N/A|
+|**2026-12-15**|**Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction**|Jing Gao et.al.|[2612.23658](http://arxiv.org/abs/2612.23658)|N/A|
+|**2026-12-14**|**CHASER: Consistent Human-Anchored Metric Reconstruction of People, Scene and Camera with Motion Priors**|Zhiyin Qian et.al.|[2612.23448](http://arxiv.org/abs/2612.23448)|N/A|
 |**2026-12-14**|**Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction**|Lei Yang et.al.|[2612.22443](http://arxiv.org/abs/2612.22443)|N/A|
 |**2026-12-14**|**GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction**|Qianliang Wu et.al.|[2612.22227](http://arxiv.org/abs/2612.22227)|N/A|
 |**2026-12-13**|**High-Speed Human Reconstruction with Events and Frames**|Samuel Francis Wallace et.al.|[2612.20969](http://arxiv.org/abs/2612.20969)|N/A|
@@ -165,7 +174,5 @@ _Select paper in 2026.10.15 - 2026.12.14_
 |**2026-10-20**|**HiQGS: Hierarchical Spatiotemporal Querying for Feed-Forward Gaussian Reconstruction**|Qiaowei Miao et.al.|[2610.27604](http://arxiv.org/abs/2610.27604)|N/A|
 |**2026-10-19**|**OV-PEAR: Observation-Verified Pose-Scale Estimation and Reconstruction for Unknown Industrial Manipulation Objects**|Guoqin Tang et.al.|[2610.25840](http://arxiv.org/abs/2610.25840)|N/A|
 |**2026-10-16**|**LonGaussian: Tracking Foundation Priors for Long-Context Feedforward Gaussian Reconstruction**|Zhoufeng Xie et.al.|[2610.23250](http://arxiv.org/abs/2610.23250)|N/A|
-|**2026-10-15**|**Motion- and Gravity-Aware Feedforward 3D Reconstruction**|Shiyao Qian et.al.|[2610.22177](http://arxiv.org/abs/2610.22177)|N/A|
-|**2026-10-15**|**GeoPano: Towards Geometrically Accurate 3D Reconstruction from a Single Panorama**|Jing OU et.al.|[2610.21297](http://arxiv.org/abs/2610.21297)|N/A|
 |**2026-10-19**|**RoboCloth: A Large-Scale Real Cloth Material Dataset for Neural Reflectance Reconstruction**|Zhen Li et.al.|[2610.21090](http://arxiv.org/abs/2610.21090)|N/A|
 
