@@ -14,10 +14,15 @@ title: NeRF & Gaussian
 
 ## NeRF & Gaussian
 
-_Select paper in 2026.10.16 - 2026.12.15_
+_Select paper in 2026.10.17 - 2026.12.16_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Ω-GS: Learned Directional Culling for 3D Gaussian Splatting**|Ziqi Li et.al.|[2612.26984](http://arxiv.org/abs/2612.26984)|N/A|
+|**2026-12-16**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](http://arxiv.org/abs/2612.26485)|N/A|
+|**2026-12-16**|**PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting**|Chengkun Li et.al.|[2612.26152](http://arxiv.org/abs/2612.26152)|N/A|
+|**2026-12-16**|**ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy**|Jiawei Zhang et.al.|[2612.25685](http://arxiv.org/abs/2612.25685)|N/A|
+|**2026-12-15**|**AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting**|Hairong Yin et.al.|[2612.25372](http://arxiv.org/abs/2612.25372)|N/A|
 |**2026-12-15**|**PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields**|Jianan Zou et.al.|[2612.24706](http://arxiv.org/abs/2612.24706)|N/A|
 |**2026-12-15**|**LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction**|Lin Chen et.al.|[2612.23870](http://arxiv.org/abs/2612.23870)|N/A|
 |**2026-12-15**|**PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views**|Yibin Zhao et.al.|[2612.23577](http://arxiv.org/abs/2612.23577)|N/A|
@@ -258,7 +263,4 @@ _Select paper in 2026.10.16 - 2026.12.15_
 |**2026-10-18**|**FineSplat: Fine Patches, Local Groups, Detailed Splats**|Hyebin Kim et.al.|[2610.25011](http://arxiv.org/abs/2610.25011)|N/A|
 |**2026-10-17**|**RoMo-GS: Efficient Online 3D Gaussian Splatting for Robot Mapping via Exposure-Integrated Motion Blur**|Sangwoo Jung et.al.|[2610.24605](http://arxiv.org/abs/2610.24605)|N/A|
 |**2026-10-17**|**HumanSkill-4D: Training-Free Language Querying of Animatable Gaussian Avatars in Space and Time**|unsu Kim et.al.|[2610.24452](http://arxiv.org/abs/2610.24452)|N/A|
-|**2026-10-16**|**X-Splat: Unified Gaussian Splatting for Joint RGB and X-ray 3D Reconstruction**|Wangze Xu et.al.|[2610.23237](http://arxiv.org/abs/2610.23237)|N/A|
-|**2026-10-16**|**Frame-Consistent Feed-Forward 3D Gaussian Splatting from Sparse Unposed Images**|Viruthshaan Vinasirajan et.al.|[2610.23039](http://arxiv.org/abs/2610.23039)|N/A|
-|**2026-10-16**|**Direct Conditional Parameterization for N-Dimensional Splatting**|Zhongpai Gao et.al.|[2610.22778](http://arxiv.org/abs/2610.22778)|N/A|
 

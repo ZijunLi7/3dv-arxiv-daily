@@ -14,10 +14,14 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.16 - 2026.12.15_
+_Select paper in 2026.10.17 - 2026.12.16_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**SSUP3R: Geometric 3D Vision That Surpasses Its Supervision**|Junyu Xie et.al.|[2612.27153](http://arxiv.org/abs/2612.27153)|N/A|
+|**2026-12-16**|**LORE: Streaming 3D Reconstruction with Local Recurrent Memory**|Haolong Li et.al.|[2612.26849](http://arxiv.org/abs/2612.26849)|N/A|
+|**2026-12-16**|**CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation**|Hongjung Lee et.al.|[2612.26390](http://arxiv.org/abs/2612.26390)|N/A|
+|**2026-12-16**|**Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors**|Justin Yue et.al.|[2612.25705](http://arxiv.org/abs/2612.25705)|N/A|
 |**2026-12-15**|**Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation**|Kevin Sheridan et.al.|[2612.25124](http://arxiv.org/abs/2612.25124)|N/A|
 |**2026-12-15**|**JODY: Joint Dynamic Actor Graph and Scene Reconstruction**|Filippo Ghilotti et.al.|[2612.24861](http://arxiv.org/abs/2612.24861)|N/A|
 |**2026-12-15**|**Plann3r: Predicting Planning Costs Grounded in 3D**|Aditya Vadali et.al.|[2612.24826](http://arxiv.org/abs/2612.24826)|N/A|
@@ -173,6 +177,5 @@ _Select paper in 2026.10.16 - 2026.12.15_
 |**2026-10-20**|**Latent Bridge: From Video Latents to 3D Geometry via Feature Alignment**|Shuai Zhang et.al.|[2610.28521](http://arxiv.org/abs/2610.28521)|N/A|
 |**2026-10-20**|**HiQGS: Hierarchical Spatiotemporal Querying for Feed-Forward Gaussian Reconstruction**|Qiaowei Miao et.al.|[2610.27604](http://arxiv.org/abs/2610.27604)|N/A|
 |**2026-10-19**|**OV-PEAR: Observation-Verified Pose-Scale Estimation and Reconstruction for Unknown Industrial Manipulation Objects**|Guoqin Tang et.al.|[2610.25840](http://arxiv.org/abs/2610.25840)|N/A|
-|**2026-10-16**|**LonGaussian: Tracking Foundation Priors for Long-Context Feedforward Gaussian Reconstruction**|Zhoufeng Xie et.al.|[2610.23250](http://arxiv.org/abs/2610.23250)|N/A|
 |**2026-10-19**|**RoboCloth: A Large-Scale Real Cloth Material Dataset for Neural Reflectance Reconstruction**|Zhen Li et.al.|[2610.21090](http://arxiv.org/abs/2610.21090)|N/A|
 
