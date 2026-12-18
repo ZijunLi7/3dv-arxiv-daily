@@ -14,10 +14,13 @@ title: Visual Localization
 
 ## Visual Localization
 
-_Select paper in 2026.10.17 - 2026.12.16_
+_Select paper in 2026.10.18 - 2026.12.17_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Brain-Guided Personalized Calibration for EEG-to-Image Retrieval Beyond Encoder Adaptation**|Kilichbek Haydarov et.al.|[2612.28754](http://arxiv.org/abs/2612.28754)|N/A|
+|**2026-12-17**|**Few-Shot Transductive Retrieval for Robust MRI Quality Checks**|Krisztian Koos et.al.|[2612.28566](http://arxiv.org/abs/2612.28566)|N/A|
+|**2026-12-17**|**Mid-level visual statistics, not semantic embeddings, are the right target for EEG image retrieval**|Jaime Delgado Saa et.al.|[2612.28299](http://arxiv.org/abs/2612.28299)|N/A|
 |**2026-12-16**|**Conformal Prediction for Reliable Visual Place Recognition**|Amanuel S. Gebreyesus et.al.|[2612.26890](http://arxiv.org/abs/2612.26890)|N/A|
 |**2026-12-16**|**SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar**|Jan Steckel et.al.|[2612.26667](http://arxiv.org/abs/2612.26667)|N/A|
 |**2026-12-16**|**Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors**|Justin Yue et.al.|[2612.25705](http://arxiv.org/abs/2612.25705)|N/A|

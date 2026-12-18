@@ -14,10 +14,14 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.17 - 2026.12.16_
+_Select paper in 2026.10.18 - 2026.12.17_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion**|Xiyuan Wei et.al.|[2612.29373](http://arxiv.org/abs/2612.29373)|N/A|
+|**2026-12-17**|**High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence**|Laura Neschen et.al.|[2612.28722](http://arxiv.org/abs/2612.28722)|N/A|
+|**2026-12-17**|**SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps**|Jingfeng Wang et.al.|[2612.28188](http://arxiv.org/abs/2612.28188)|N/A|
+|**2026-12-17**|**RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig**|Vladislav Lomtev et.al.|[2612.27727](http://arxiv.org/abs/2612.27727)|N/A|
 |**2026-12-16**|**SSUP3R: Geometric 3D Vision That Surpasses Its Supervision**|Junyu Xie et.al.|[2612.27153](http://arxiv.org/abs/2612.27153)|N/A|
 |**2026-12-16**|**LORE: Streaming 3D Reconstruction with Local Recurrent Memory**|Haolong Li et.al.|[2612.26849](http://arxiv.org/abs/2612.26849)|N/A|
 |**2026-12-16**|**CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation**|Hongjung Lee et.al.|[2612.26390](http://arxiv.org/abs/2612.26390)|N/A|
