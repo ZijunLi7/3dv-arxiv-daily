@@ -14,10 +14,13 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.20 - 2026.12.17_
+_Select paper in 2026.10.21 - 2026.12.18_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Delta3R: Delta Memory for Streaming 3D Reconstruction**|Yang Liu et.al.|[2612.31363](http://arxiv.org/abs/2612.31363)|N/A|
+|**2026-12-18**|**WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention**|Pengfei Wang et.al.|[2612.30758](http://arxiv.org/abs/2612.30758)|N/A|
+|**2026-12-18**|**C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind**|Tuan Duc Ngo et.al.|[2612.29812](http://arxiv.org/abs/2612.29812)|N/A|
 |**2026-12-17**|**CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion**|Xiyuan Wei et.al.|[2612.29373](http://arxiv.org/abs/2612.29373)|N/A|
 |**2026-12-17**|**High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence**|Laura Neschen et.al.|[2612.28722](http://arxiv.org/abs/2612.28722)|N/A|
 |**2026-12-17**|**SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps**|Jingfeng Wang et.al.|[2612.28188](http://arxiv.org/abs/2612.28188)|N/A|
@@ -177,7 +180,4 @@ _Select paper in 2026.10.20 - 2026.12.17_
 |**2026-10-21**|**DewHand: Direct Metric World-Space Hand Motion Reconstruction from Egocentric Videos**|Naru Suzuki et.al.|[2610.29936](http://arxiv.org/abs/2610.29936)|N/A|
 |**2026-10-21**|**GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models**|Qinfan Zhang et.al.|[2610.29866](http://arxiv.org/abs/2610.29866)|N/A|
 |**2026-10-21**|**BlazeVGGT: 13x Faster VGGT at 2,000 Frames via Camera Token without Training**|Shujun Yao et.al.|[2610.29454](http://arxiv.org/abs/2610.29454)|N/A|
-|**2026-10-20**|**SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images**|Rundong Luo et.al.|[2610.28585](http://arxiv.org/abs/2610.28585)|N/A|
-|**2026-10-20**|**Latent Bridge: From Video Latents to 3D Geometry via Feature Alignment**|Shuai Zhang et.al.|[2610.28521](http://arxiv.org/abs/2610.28521)|N/A|
-|**2026-10-20**|**HiQGS: Hierarchical Spatiotemporal Querying for Feed-Forward Gaussian Reconstruction**|Qiaowei Miao et.al.|[2610.27604](http://arxiv.org/abs/2610.27604)|N/A|
 

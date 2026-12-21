@@ -14,10 +14,13 @@ title: Depth Estimation
 
 ## Depth Estimation
 
-_Select paper in 2026.10.20 - 2026.12.17_
+_Select paper in 2026.10.21 - 2026.12.18_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation**|Jiayi Yuan et.al.|[2612.30232](http://arxiv.org/abs/2612.30232)|N/A|
+|**2026-12-18**|**SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation**|Jiyoon Kim et.al.|[2612.30118](http://arxiv.org/abs/2612.30118)|N/A|
+|**2026-12-18**|**ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency**|Samuel Harding et.al.|[2612.29900](http://arxiv.org/abs/2612.29900)|N/A|
 |**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](http://arxiv.org/abs/2612.28099)|N/A|
 |**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](http://arxiv.org/abs/2612.24835)|N/A|
 |**2026-12-14**|**ADEPT: Robust Generative Depth Estimation from Any Depth Prompt**|Kun Wang et.al.|[2612.21774](http://arxiv.org/abs/2612.21774)|N/A|
@@ -92,6 +95,4 @@ _Select paper in 2026.10.20 - 2026.12.17_
 |**2026-10-27**|**Metric Scale for Insta360 Structure-from-Motion from the Camera's Embedded IMU**|Davide Cuttini et.al.|[2610.35554](http://arxiv.org/abs/2610.35554)|N/A|
 |**2026-10-26**|**Zero-Shot Monocular Depth Estimation for Visual Perception in Lower-Limb Prostheses**|Ishi Vijayvergiya et.al.|[2610.35018](http://arxiv.org/abs/2610.35018)|N/A|
 |**2026-10-22**|**WildDepth-v2: A Synchronized RGB--LiDAR--Radar Dataset and Benchmark for Metric Depth, Motion, and Tracking of Wildlife**|Muhammad Aamir et.al.|[2610.31123](http://arxiv.org/abs/2610.31123)|N/A|
-|**2026-10-20**|**Real2Sem2Real: 3D Semantic Augmentations for Robot Learning from a Single Human RGB Demonstration**|Matthew Strong et.al.|[2610.28880](http://arxiv.org/abs/2610.28880)|N/A|
-|**2026-10-20**|**OmniVLoc: Topo-metric Visual Localization for Omnidirectional Cameras**|Zhuo Yu et.al.|[2610.27522](http://arxiv.org/abs/2610.27522)|N/A|
 
