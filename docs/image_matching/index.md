@@ -14,10 +14,11 @@ title: Image Matching
 
 ## Image Matching
 
-_Select paper in 2026.10.21 - 2026.12.18_
+_Select paper in 2026.10.22 - 2026.12.21_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**A foundation model for label-efficient analysis of ocular surface images**|Meilu Zhu et.al.|[2612.33899](http://arxiv.org/abs/2612.33899)|N/A|
 |**2026-12-18**|**SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding**|Arda Eren Dogru et.al.|[2612.30745](http://arxiv.org/abs/2612.30745)|N/A|
 |**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093](http://arxiv.org/abs/2612.26093)|N/A|
 |**2026-12-09**|**Match Ambiguity as a Pre-Render Warning of Panorama Stitching Failure on Retail Shelves**|Jaivardhan Biyani et.al.|[2612.14912](http://arxiv.org/abs/2612.14912)|N/A|

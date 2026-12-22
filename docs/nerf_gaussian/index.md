@@ -14,10 +14,20 @@ title: NeRF & Gaussian
 
 ## NeRF & Gaussian
 
-_Select paper in 2026.10.21 - 2026.12.18_
+_Select paper in 2026.10.22 - 2026.12.21_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian**|Jinwoo Lee et.al.|[2612.33904](http://arxiv.org/abs/2612.33904)|N/A|
+|**2026-12-21**|**Progressive 4D Gaussian Splatting for Dynamic Scene Rendering**|Jiacong Chen et.al.|[2612.33815](http://arxiv.org/abs/2612.33815)|N/A|
+|**2026-12-20**|**MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera**|Qing Cheng et.al.|[2612.33696](http://arxiv.org/abs/2612.33696)|N/A|
+|**2026-12-20**|**VDGS: Improving Fidelity in Fast 3D Gaussian Splatting Training via Virtual Densification**|Xiaobin Deng et.al.|[2612.33250](http://arxiv.org/abs/2612.33250)|N/A|
+|**2026-12-20**|**Splat in Place: Point-Pinned Gaussians for 3D Point Cloud Segmentation**|RenJie Shen et.al.|[2612.32879](http://arxiv.org/abs/2612.32879)|N/A|
+|**2026-12-20**|**On-Demand Feed-Forward 4D Gaussian Splatting**|Ruxiao Duan et.al.|[2612.32778](http://arxiv.org/abs/2612.32778)|N/A|
+|**2026-12-19**|**HyperSense-GS: Sensor Aware Spectral-Angular Gaussian Splatting for Hyperspectral Novel View Synthesis**|Christopher Thirgood et.al.|[2612.32626](http://arxiv.org/abs/2612.32626)|N/A|
+|**2026-12-19**|**Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression**|Simo Zhu et.al.|[2612.32499](http://arxiv.org/abs/2612.32499)|N/A|
+|**2026-12-19**|**GeoTexGS: Geometry-Anchored Textured Gaussian Splatting for Cinematic Medical Visualization**|Difu Tan et.al.|[2612.32084](http://arxiv.org/abs/2612.32084)|N/A|
+|**2026-12-19**|**GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On**|Xiangyu Mu et.al.|[2612.31930](http://arxiv.org/abs/2612.31930)|N/A|
 |**2026-12-18**|**UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images**|Sunjae Jeong et.al.|[2612.30578](http://arxiv.org/abs/2612.30578)|N/A|
 |**2026-12-18**|**Higher Order Gaussian Splatting**|Finn M. Sherry et.al.|[2612.30342](http://arxiv.org/abs/2612.30342)|N/A|
 |**2026-12-18**|**VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting**|Zhang Chen et.al.|[2612.30187](http://arxiv.org/abs/2612.30187)|N/A|
@@ -251,9 +261,4 @@ _Select paper in 2026.10.21 - 2026.12.18_
 |**2026-10-22**|**RecallGS: Geometry-Grounded Recall for Online Semantic Gaussian Splatting**|Thanh-Khoi Nguyen et.al.|[2610.31293](http://arxiv.org/abs/2610.31293)|N/A|
 |**2026-10-22**|**H-2DGS: Height-Field Gaussian Splatting for Sharp and Deformable Neurosurgical Surface Reconstruction**|Zhang Zichuan et.al.|[2610.30910](http://arxiv.org/abs/2610.30910)|N/A|
 |**2026-10-22**|**GSHeadRelight: Fast Relightability for 3D Gaussian Head Synthesis**|Henglei Lv et.al.|[2610.30619](http://arxiv.org/abs/2610.30619)|N/A|
-|**2026-10-21**|**R4DGS: Referring Segmentation in 4D Gaussian Splatting**|Bangpu Chen et.al.|[2610.30326](http://arxiv.org/abs/2610.30326)|N/A|
-|**2026-10-21**|**ClunoGS: Compact Language 3D Gaussian Splatting via Unified Optimization**|Jian Xu et.al.|[2610.30013](http://arxiv.org/abs/2610.30013)|N/A|
-|**2026-10-21**|**AOV-GS: Active Open-Vocabulary Semantic Mapping with 3D Gaussian Splatting**|Rodion Shkokov et.al.|[2610.29374](http://arxiv.org/abs/2610.29374)|N/A|
-|**2026-10-21**|**DriftNeRF: Cross-Ray Density Drifting for Sparse-View Neural Radiance Fields**|Juntang Wang et.al.|[2610.29106](http://arxiv.org/abs/2610.29106)|N/A|
-|**2026-10-21**|**Learning from Automatic 3D Gaussian Splatting Edits for Online Bayesian Scene Change Detection**|Changrui Zhu et.al.|[2610.28490](http://arxiv.org/abs/2610.28490)|N/A|
 

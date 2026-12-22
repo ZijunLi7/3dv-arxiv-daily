@@ -14,10 +14,14 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.21 - 2026.12.18_
+_Select paper in 2026.10.22 - 2026.12.21_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-20**|**WalkHazard: A Benchmark for Sidewalk Hazard Reconstruction from Consumer Phone Captures**|Nandi Yang et.al.|[2612.33755](http://arxiv.org/abs/2612.33755)|N/A|
+|**2026-12-20**|**ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions**|Tianhan Xu et.al.|[2612.33552](http://arxiv.org/abs/2612.33552)|N/A|
+|**2026-12-19**|**AquaStream: Feedforward Streaming 3D Reconstruction in Underwater Environments**|Cunhao Zhu et.al.|[2612.32275](http://arxiv.org/abs/2612.32275)|N/A|
+|**2026-12-19**|**Relay3R: Rethinking Frame Participation in Feed-Forward 3D Reconstruction**|Lanbo Xu et.al.|[2612.32227](http://arxiv.org/abs/2612.32227)|N/A|
 |**2026-12-18**|**Delta3R: Delta Memory for Streaming 3D Reconstruction**|Yang Liu et.al.|[2612.31363](http://arxiv.org/abs/2612.31363)|N/A|
 |**2026-12-18**|**WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention**|Pengfei Wang et.al.|[2612.30758](http://arxiv.org/abs/2612.30758)|N/A|
 |**2026-12-18**|**C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind**|Tuan Duc Ngo et.al.|[2612.29812](http://arxiv.org/abs/2612.29812)|N/A|
@@ -177,7 +181,4 @@ _Select paper in 2026.10.21 - 2026.12.18_
 |**2026-10-22**|**HiP3R: Hierarchical Pose Graphs for Long-Horizon 3D Reconstruction**|Zunnan Xu et.al.|[2610.31635](http://arxiv.org/abs/2610.31635)|N/A|
 |**2026-10-22**|**Stream4D: Streaming 4D Reconstruction with Training-free Motion Decoupling via Causal KV-Cache Attention**|Wei Zhang et.al.|[2610.31320](http://arxiv.org/abs/2610.31320)|N/A|
 |**2026-10-22**|**AgentDreamer: Agentic 3D Motion Reasoning for Text-Controllable Physics Simulation**|Mijeong Kim et.al.|[2610.30679](http://arxiv.org/abs/2610.30679)|N/A|
-|**2026-10-21**|**DewHand: Direct Metric World-Space Hand Motion Reconstruction from Egocentric Videos**|Naru Suzuki et.al.|[2610.29936](http://arxiv.org/abs/2610.29936)|N/A|
-|**2026-10-21**|**GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models**|Qinfan Zhang et.al.|[2610.29866](http://arxiv.org/abs/2610.29866)|N/A|
-|**2026-10-21**|**BlazeVGGT: 13x Faster VGGT at 2,000 Frames via Camera Token without Training**|Shujun Yao et.al.|[2610.29454](http://arxiv.org/abs/2610.29454)|N/A|
 
