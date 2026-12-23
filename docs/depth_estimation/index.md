@@ -14,10 +14,12 @@ title: Depth Estimation
 
 ## Depth Estimation
 
-_Select paper in 2026.10.22 - 2026.12.21_
+_Select paper in 2026.10.23 - 2026.12.22_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|N/A|
+|**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching**|Yuzhou Wang et.al.|[2612.36254](http://arxiv.org/abs/2612.36254)|N/A|
 |**2026-12-19**|**Seeing Through in Order: Multi-Layer Depth Estimation with Explicit Layer Existence and Raw-Depth Supervision**|Zihao Wang et.al.|[2612.32322](http://arxiv.org/abs/2612.32322)|N/A|
 |**2026-12-18**|**TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation**|Jiayi Yuan et.al.|[2612.30232](http://arxiv.org/abs/2612.30232)|N/A|
 |**2026-12-18**|**SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation**|Jiyoon Kim et.al.|[2612.30118](http://arxiv.org/abs/2612.30118)|N/A|
@@ -95,5 +97,4 @@ _Select paper in 2026.10.22 - 2026.12.21_
 |**2026-10-27**|**Efficacy of Monocular Depth Estimation in Lunar Environments**|Michael W. Lanighan et.al.|[2610.38080](http://arxiv.org/abs/2610.38080)|N/A|
 |**2026-10-27**|**Metric Scale for Insta360 Structure-from-Motion from the Camera's Embedded IMU**|Davide Cuttini et.al.|[2610.35554](http://arxiv.org/abs/2610.35554)|N/A|
 |**2026-10-26**|**Zero-Shot Monocular Depth Estimation for Visual Perception in Lower-Limb Prostheses**|Ishi Vijayvergiya et.al.|[2610.35018](http://arxiv.org/abs/2610.35018)|N/A|
-|**2026-10-22**|**WildDepth-v2: A Synchronized RGB--LiDAR--Radar Dataset and Benchmark for Metric Depth, Motion, and Tracking of Wildlife**|Muhammad Aamir et.al.|[2610.31123](http://arxiv.org/abs/2610.31123)|N/A|
 

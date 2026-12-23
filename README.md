@@ -1,4 +1,4 @@
-## Select paper in 2026.10.22 - 2026.12.21
+## Select paper in 2026.10.23 - 2026.12.22
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -14,6 +14,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction**|Kai Guan et.al.|[2612.37177](http://arxiv.org/abs/2612.37177)|N/A|
+|**2026-12-22**|**VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction**|Heyue Qian et.al.|[2612.36944](http://arxiv.org/abs/2612.36944)|N/A|
+|**2026-12-22**|**SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction**|Jun Jiang et.al.|[2612.36188](http://arxiv.org/abs/2612.36188)|N/A|
+|**2026-12-21**|**DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction**|Xudong Jiang et.al.|[2612.35478](http://arxiv.org/abs/2612.35478)|N/A|
+|**2026-12-21**|**LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans**|Yuheng Liu et.al.|[2612.34577](http://arxiv.org/abs/2612.34577)|N/A|
 |**2026-12-20**|**WalkHazard: A Benchmark for Sidewalk Hazard Reconstruction from Consumer Phone Captures**|Nandi Yang et.al.|[2612.33755](http://arxiv.org/abs/2612.33755)|N/A|
 |**2026-12-20**|**ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions**|Tianhan Xu et.al.|[2612.33552](http://arxiv.org/abs/2612.33552)|N/A|
 |**2026-12-19**|**AquaStream: Feedforward Streaming 3D Reconstruction in Underwater Environments**|Cunhao Zhu et.al.|[2612.32275](http://arxiv.org/abs/2612.32275)|N/A|
@@ -173,17 +178,15 @@
 |**2026-10-25**|**Hybrid Mamba-Transformer Network for Single-Shot 3D Reconstruction from Fringe Patterns**|Xinjie Zhou et.al.|[2610.33988](http://arxiv.org/abs/2610.33988)|N/A|
 |**2026-10-24**|**FreeView: Robust 3D Reconstruction from Uncurated Views**|Junho Kim et.al.|[2610.33656](http://arxiv.org/abs/2610.33656)|N/A|
 |**2026-10-24**|**GeoLift: Grounding Video Spatial Reasoning in Explicit 3D Maps**|Xinglin Li et.al.|[2610.33558](http://arxiv.org/abs/2610.33558)|N/A|
-|**2026-10-22**|**OmniRay: Camera-Agnostic Monocular 3D Reconstruction with Composite Ray Fields**|Namitha Guruprasad et.al.|[2610.31645](http://arxiv.org/abs/2610.31645)|N/A|
-|**2026-10-22**|**HiP3R: Hierarchical Pose Graphs for Long-Horizon 3D Reconstruction**|Zunnan Xu et.al.|[2610.31635](http://arxiv.org/abs/2610.31635)|N/A|
-|**2026-10-22**|**Stream4D: Streaming 4D Reconstruction with Training-free Motion Decoupling via Causal KV-Cache Attention**|Wei Zhang et.al.|[2610.31320](http://arxiv.org/abs/2610.31320)|N/A|
-|**2026-10-22**|**AgentDreamer: Agentic 3D Motion Reasoning for Text-Controllable Physics Simulation**|Mijeong Kim et.al.|[2610.30679](http://arxiv.org/abs/2610.30679)|N/A|
 
-<p align=right>(<a href=#select-paper-in-20261022---20261221>back to top</a>)</p>
+<p align=right>(<a href=#select-paper-in-20261023---20261222>back to top</a>)</p>
 
 ## Depth Estimation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|N/A|
+|**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching**|Yuzhou Wang et.al.|[2612.36254](http://arxiv.org/abs/2612.36254)|N/A|
 |**2026-12-19**|**Seeing Through in Order: Multi-Layer Depth Estimation with Explicit Layer Existence and Raw-Depth Supervision**|Zihao Wang et.al.|[2612.32322](http://arxiv.org/abs/2612.32322)|N/A|
 |**2026-12-18**|**TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation**|Jiayi Yuan et.al.|[2612.30232](http://arxiv.org/abs/2612.30232)|N/A|
 |**2026-12-18**|**SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation**|Jiyoon Kim et.al.|[2612.30118](http://arxiv.org/abs/2612.30118)|N/A|
@@ -261,14 +264,19 @@
 |**2026-10-27**|**Efficacy of Monocular Depth Estimation in Lunar Environments**|Michael W. Lanighan et.al.|[2610.38080](http://arxiv.org/abs/2610.38080)|N/A|
 |**2026-10-27**|**Metric Scale for Insta360 Structure-from-Motion from the Camera's Embedded IMU**|Davide Cuttini et.al.|[2610.35554](http://arxiv.org/abs/2610.35554)|N/A|
 |**2026-10-26**|**Zero-Shot Monocular Depth Estimation for Visual Perception in Lower-Limb Prostheses**|Ishi Vijayvergiya et.al.|[2610.35018](http://arxiv.org/abs/2610.35018)|N/A|
-|**2026-10-22**|**WildDepth-v2: A Synchronized RGB--LiDAR--Radar Dataset and Benchmark for Metric Depth, Motion, and Tracking of Wildlife**|Muhammad Aamir et.al.|[2610.31123](http://arxiv.org/abs/2610.31123)|N/A|
 
-<p align=right>(<a href=#select-paper-in-20261022---20261221>back to top</a>)</p>
+<p align=right>(<a href=#select-paper-in-20261023---20261222>back to top</a>)</p>
 
 ## Visual Localization
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525](http://arxiv.org/abs/2612.37525)|N/A|
+|**2026-12-22**|**R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization**|Yibin Ye et.al.|[2612.36846](http://arxiv.org/abs/2612.36846)|N/A|
+|**2026-12-22**|**Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions**|Mohamed Gallai et.al.|[2612.36775](http://arxiv.org/abs/2612.36775)|N/A|
+|**2026-12-21**|**LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection**|Kaige Liang et.al.|[2612.35470](http://arxiv.org/abs/2612.35470)|N/A|
+|**2026-12-21**|**FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval**|Shuhuai Wang et.al.|[2612.34560](http://arxiv.org/abs/2612.34560)|N/A|
+|**2026-12-21**|**HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM**|Xuanwei An et.al.|[2612.34292](http://arxiv.org/abs/2612.34292)|N/A|
 |**2026-12-20**|**MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera**|Qing Cheng et.al.|[2612.33696](http://arxiv.org/abs/2612.33696)|N/A|
 |**2026-12-19**|**Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References**|Jiahe Cui et.al.|[2612.32457](http://arxiv.org/abs/2612.32457)|N/A|
 |**2026-12-18**|**MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM**|Luca Crupi et.al.|[2612.30703](http://arxiv.org/abs/2612.30703)|N/A|
@@ -384,16 +392,14 @@
 |**2026-10-26**|**VPR-Space: A Benchmark for Visual Place Recognition in Space Analog Domains**|Richard Fechner et.al.|[2610.35642](http://arxiv.org/abs/2610.35642)|N/A|
 |**2026-10-23**|**Bracketing Shows the Way: Adaptive Multi-Exposure Policy as Input for Robust Visual SLAM**|Olivier Gamache et.al.|[2610.33174](http://arxiv.org/abs/2610.33174)|N/A|
 |**2026-10-23**|**Guided Zero-Shot Anomaly Explanation for Anonymized Crowd Video Monitoring: Context, Categorization, and Spatial Localization**|Mulugeta Weldezgina Asres et.al.|[2610.32073](http://arxiv.org/abs/2610.32073)|N/A|
-|**2026-10-22**|**MVLoMa: Multi-View Local Feature Matching with Any Geometry Foundation Model**|Xinyang Lu et.al.|[2610.31321](http://arxiv.org/abs/2610.31321)|N/A|
-|**2026-10-22**|**Consistent Distributed Invariant EKF SLAM with Point and Object Features**|Mengya Xu et.al.|[2610.31221](http://arxiv.org/abs/2610.31221)|N/A|
-|**2026-10-22**|**Evaluation of Front-End Feature Matching for Lunar Visual SLAM**|Guillem Casadesus Vila et.al.|[2610.30774](http://arxiv.org/abs/2610.30774)|N/A|
 
-<p align=right>(<a href=#select-paper-in-20261022---20261221>back to top</a>)</p>
+<p align=right>(<a href=#select-paper-in-20261023---20261222>back to top</a>)</p>
 
 ## Image Matching
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?**|Mousa Shaya et.al.|[2612.35309](http://arxiv.org/abs/2612.35309)|N/A|
 |**2026-12-21**|**A foundation model for label-efficient analysis of ocular surface images**|Meilu Zhu et.al.|[2612.33899](http://arxiv.org/abs/2612.33899)|N/A|
 |**2026-12-18**|**SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding**|Arda Eren Dogru et.al.|[2612.30745](http://arxiv.org/abs/2612.30745)|N/A|
 |**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093](http://arxiv.org/abs/2612.26093)|N/A|
@@ -410,14 +416,22 @@
 |**2026-10-29**|**Comprehensive empirical evaluation of feature extractors in computer vision**|Murat Isik et.al.|[2610.39551](http://arxiv.org/abs/2610.39551)|N/A|
 |**2026-10-28**|**Aligning Misaligned Benchmarks for Single-View Novel View Synthesis**|Yang-Che Tseng et.al.|[2610.38349](http://arxiv.org/abs/2610.38349)|N/A|
 |**2026-10-23**|**ACVA-Bench: Beyond Prompt Following in Abstract Concept Visualization Ability for Text-to-Image Models**|Mengyan Wang et.al.|[2610.32058](http://arxiv.org/abs/2610.32058)|N/A|
-|**2026-10-22**|**HimmBO: High-Dimensional Interactive Model-Merging Bayesian Optimization for Image Generation**|Jinyuan Mao et.al.|[2610.30875](http://arxiv.org/abs/2610.30875)|N/A|
 
-<p align=right>(<a href=#select-paper-in-20261022---20261221>back to top</a>)</p>
+<p align=right>(<a href=#select-paper-in-20261023---20261222>back to top</a>)</p>
 
 ## NeRF & Gaussian
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis**|Suhyeon Ha et.al.|[2612.37198](http://arxiv.org/abs/2612.37198)|N/A|
+|**2026-12-22**|**SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting**|Yi Bao et.al.|[2612.37051](http://arxiv.org/abs/2612.37051)|N/A|
+|**2026-12-22**|**EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition**|Zijun Che et.al.|[2612.36877](http://arxiv.org/abs/2612.36877)|N/A|
+|**2026-12-22**|**OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting**|Filippo Bartolucci et.al.|[2612.36625](http://arxiv.org/abs/2612.36625)|N/A|
+|**2026-12-21**|**StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection**|Matthew Strong et.al.|[2612.35960](http://arxiv.org/abs/2612.35960)|N/A|
+|**2026-12-21**|**CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting**|Hao Feng et.al.|[2612.35100](http://arxiv.org/abs/2612.35100)|N/A|
+|**2026-12-21**|**DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting**|Annamalai Lakshmanan et.al.|[2612.34987](http://arxiv.org/abs/2612.34987)|N/A|
+|**2026-12-21**|**SampleSplat: Efficient Feed-Forward 3D Gaussian Splatting via Scene-Aware Spatial Sampling**|Ruishu Zhu et.al.|[2612.34595](http://arxiv.org/abs/2612.34595)|N/A|
+|**2026-12-21**|**HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM**|Xuanwei An et.al.|[2612.34292](http://arxiv.org/abs/2612.34292)|N/A|
 |**2026-12-21**|**The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian**|Jinwoo Lee et.al.|[2612.33904](http://arxiv.org/abs/2612.33904)|N/A|
 |**2026-12-21**|**Progressive 4D Gaussian Splatting for Dynamic Scene Rendering**|Jiacong Chen et.al.|[2612.33815](http://arxiv.org/abs/2612.33815)|N/A|
 |**2026-12-20**|**MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera**|Qing Cheng et.al.|[2612.33696](http://arxiv.org/abs/2612.33696)|N/A|
@@ -658,11 +672,8 @@
 |**2026-10-25**|**Birth-Death Structural Learning for 3D Gaussian Splatting**|Quan Tran Hong et.al.|[2610.34344](http://arxiv.org/abs/2610.34344)|N/A|
 |**2026-10-25**|**RacerGS: Residual-Autoregressive Context for 3D Gaussian Splatting Compression**|Wenqing Wang et.al.|[2610.34263](http://arxiv.org/abs/2610.34263)|N/A|
 |**2026-10-25**|**ParetoGS: High-Quality Continuous-Budget 3D Gaussian Splatting with Sparse Adapted Anchors**|Xiaobin Deng et.al.|[2610.34235](http://arxiv.org/abs/2610.34235)|N/A|
-|**2026-10-22**|**RecallGS: Geometry-Grounded Recall for Online Semantic Gaussian Splatting**|Thanh-Khoi Nguyen et.al.|[2610.31293](http://arxiv.org/abs/2610.31293)|N/A|
-|**2026-10-22**|**H-2DGS: Height-Field Gaussian Splatting for Sharp and Deformable Neurosurgical Surface Reconstruction**|Zhang Zichuan et.al.|[2610.30910](http://arxiv.org/abs/2610.30910)|N/A|
-|**2026-10-22**|**GSHeadRelight: Fast Relightability for 3D Gaussian Head Synthesis**|Henglei Lv et.al.|[2610.30619](http://arxiv.org/abs/2610.30619)|N/A|
 
-<p align=right>(<a href=#select-paper-in-20261022---20261221>back to top</a>)</p>
+<p align=right>(<a href=#select-paper-in-20261023---20261222>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
