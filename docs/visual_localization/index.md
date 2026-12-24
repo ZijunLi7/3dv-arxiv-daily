@@ -14,11 +14,13 @@ title: Visual Localization
 
 ## Visual Localization
 
-_Select paper in 2026.10.23 - 2026.12.22_
+_Select paper in 2026.10.24 - 2026.12.23_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-22**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525](http://arxiv.org/abs/2612.37525)|N/A|
+|**2026-12-23**|**Composed Document Image Retrieval via Edit-Localized Patch Prediction**|Samyak Rawlekar et.al.|[2612.38339](http://arxiv.org/abs/2612.38339)|N/A|
+|**2026-12-23**|**SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval**|Yuanmin Tang et.al.|[2612.38192](http://arxiv.org/abs/2612.38192)|N/A|
+|**2026-12-23**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525](http://arxiv.org/abs/2612.37525)|N/A|
 |**2026-12-22**|**R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization**|Yibin Ye et.al.|[2612.36846](http://arxiv.org/abs/2612.36846)|N/A|
 |**2026-12-22**|**Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions**|Mohamed Gallai et.al.|[2612.36775](http://arxiv.org/abs/2612.36775)|N/A|
 |**2026-12-21**|**LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection**|Kaige Liang et.al.|[2612.35470](http://arxiv.org/abs/2612.35470)|N/A|
@@ -137,6 +139,4 @@ _Select paper in 2026.10.23 - 2026.12.22_
 |**2026-10-27**|**LingGS: Decoupling Feed-Forward Geometry Prediction from Camera Tracking for High-Fidelity Gaussian SLAM**|Da Li et.al.|[2610.36853](http://arxiv.org/abs/2610.36853)|N/A|
 |**2026-10-26**|**SG^2SLAM: Spatial Geometry-Informed 3D Gaussian Splatting SLAM for Monocular Outdoor Navigation**|Ziang Guo et.al.|[2610.36312](http://arxiv.org/abs/2610.36312)|N/A|
 |**2026-10-26**|**VPR-Space: A Benchmark for Visual Place Recognition in Space Analog Domains**|Richard Fechner et.al.|[2610.35642](http://arxiv.org/abs/2610.35642)|N/A|
-|**2026-10-23**|**Bracketing Shows the Way: Adaptive Multi-Exposure Policy as Input for Robust Visual SLAM**|Olivier Gamache et.al.|[2610.33174](http://arxiv.org/abs/2610.33174)|N/A|
-|**2026-10-23**|**Guided Zero-Shot Anomaly Explanation for Anonymized Crowd Video Monitoring: Context, Categorization, and Spatial Localization**|Mulugeta Weldezgina Asres et.al.|[2610.32073](http://arxiv.org/abs/2610.32073)|N/A|
 

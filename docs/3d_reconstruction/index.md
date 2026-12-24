@@ -14,10 +14,13 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.23 - 2026.12.22_
+_Select paper in 2026.10.24 - 2026.12.23_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs**|Zhengxuan Wei et.al.|[2612.39604](http://arxiv.org/abs/2612.39604)|N/A|
+|**2026-12-23**|**RISE: Reconstructing Interactive 3D Scene from a Single Image**|Xiaocong Zeng et.al.|[2612.38588](http://arxiv.org/abs/2612.38588)|N/A|
+|**2026-12-23**|**GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction**|Jaehun Kim et.al.|[2612.38240](http://arxiv.org/abs/2612.38240)|N/A|
 |**2026-12-22**|**Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction**|Kai Guan et.al.|[2612.37177](http://arxiv.org/abs/2612.37177)|N/A|
 |**2026-12-22**|**VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction**|Heyue Qian et.al.|[2612.36944](http://arxiv.org/abs/2612.36944)|N/A|
 |**2026-12-22**|**SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction**|Jun Jiang et.al.|[2612.36188](http://arxiv.org/abs/2612.36188)|N/A|

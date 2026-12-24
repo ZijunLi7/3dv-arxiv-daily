@@ -14,10 +14,17 @@ title: NeRF & Gaussian
 
 ## NeRF & Gaussian
 
-_Select paper in 2026.10.23 - 2026.12.22_
+_Select paper in 2026.10.24 - 2026.12.23_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**S $^3$ C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes**|Kang Du et.al.|[2612.39461](http://arxiv.org/abs/2612.39461)|N/A|
+|**2026-12-23**|**GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving**|Rui Yang et.al.|[2612.38685](http://arxiv.org/abs/2612.38685)|N/A|
+|**2026-12-23**|**VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting**|Joonsik Nam et.al.|[2612.38456](http://arxiv.org/abs/2612.38456)|N/A|
+|**2026-12-23**|**SelfFence: Training-Free, Self-Calibrated Filtering for Mesh Extraction from Gaussian Splatting**|Yukun Shi et.al.|[2612.38340](http://arxiv.org/abs/2612.38340)|N/A|
+|**2026-12-23**|**SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting**|Devjyoti Chakraborty et.al.|[2612.38330](http://arxiv.org/abs/2612.38330)|N/A|
+|**2026-12-23**|**4D-CTBakeGS: Baking Photorealistic 4D CT into Eulerian Gaussian Splats**|Haruki Fukuda et.al.|[2612.38326](http://arxiv.org/abs/2612.38326)|N/A|
+|**2026-12-22**|**Painter's GS: Progressive Residual Learning for Gaussian Splatting**|Jongyoon Kim et.al.|[2612.37777](http://arxiv.org/abs/2612.37777)|N/A|
 |**2026-12-22**|**3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis**|Suhyeon Ha et.al.|[2612.37198](http://arxiv.org/abs/2612.37198)|N/A|
 |**2026-12-22**|**SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting**|Yi Bao et.al.|[2612.37051](http://arxiv.org/abs/2612.37051)|N/A|
 |**2026-12-22**|**EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition**|Zijun Che et.al.|[2612.36877](http://arxiv.org/abs/2612.36877)|N/A|
