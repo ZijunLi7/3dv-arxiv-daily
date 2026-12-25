@@ -14,10 +14,12 @@ title: Depth Estimation
 
 ## Depth Estimation
 
-_Select paper in 2026.10.24 - 2026.12.23_
+_Select paper in 2026.10.25 - 2026.12.24_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery**|Jinqi Bai et.al.|[2612.40617](http://arxiv.org/abs/2612.40617)|N/A|
+|**2026-12-24**|**GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation**|Jianbo Li et.al.|[2612.40445](http://arxiv.org/abs/2612.40445)|N/A|
 |**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|N/A|
 |**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching**|Yuzhou Wang et.al.|[2612.36254](http://arxiv.org/abs/2612.36254)|N/A|
 |**2026-12-19**|**Seeing Through in Order: Multi-Layer Depth Estimation with Explicit Layer Existence and Raw-Depth Supervision**|Zihao Wang et.al.|[2612.32322](http://arxiv.org/abs/2612.32322)|N/A|
