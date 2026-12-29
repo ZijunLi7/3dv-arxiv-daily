@@ -14,13 +14,15 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.28 - 2026.12.24_
+_Select paper in 2026.10.29 - 2026.12.28_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-25**|**Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction**|ShaoWei Huang et.al.|[2612.41763](http://arxiv.org/abs/2612.41763)|N/A|
+|**2026-12-25**|**ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning**|Yixuan Han et.al.|[2612.41688](http://arxiv.org/abs/2612.41688)|N/A|
 |**2026-12-24**|**One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**|Yiran Guan et.al.|[2612.41456](http://arxiv.org/abs/2612.41456)|N/A|
 |**2026-12-24**|**FORA: Allocating Gaussians Across Time for Feed-Forward Driving Scene Reconstruction**|Jiacheng Zuo et.al.|[2612.41130](http://arxiv.org/abs/2612.41130)|N/A|
-|**2026-12-24**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Xunzhi Zheng et.al.|[2612.40950](http://arxiv.org/abs/2612.40950)|N/A|
+|**2026-12-28**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Xunzhi Zheng et.al.|[2612.40950](http://arxiv.org/abs/2612.40950)|N/A|
 |**2026-12-24**|**PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction**|Jing Ou et.al.|[2612.40650](http://arxiv.org/abs/2612.40650)|N/A|
 |**2026-12-23**|**Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs**|Zhengxuan Wei et.al.|[2612.39604](http://arxiv.org/abs/2612.39604)|N/A|
 |**2026-12-23**|**RISE: Reconstructing Interactive 3D Scene from a Single Image**|Xiaocong Zeng et.al.|[2612.38588](http://arxiv.org/abs/2612.38588)|N/A|
@@ -176,6 +178,4 @@ _Select paper in 2026.10.28 - 2026.12.24_
 |**2026-11-01**|**EgoMo3R: Joint Egocentric Motion and Scene Reconstruction**|Chaitanya Patel et.al.|[2611.01627](http://arxiv.org/abs/2611.01627)|N/A|
 |**2026-10-31**|**SceneBound: How Much Should a Streaming 3D Reconstruction Model Remember?**|Ziming Wang et.al.|[2611.00756](http://arxiv.org/abs/2611.00756)|N/A|
 |**2026-10-29**|**EgoHSI3R: Online 4D Hand-Scene Interaction Reconstruction from Egocentric Video**|Mingzhi Pei et.al.|[2610.40832](http://arxiv.org/abs/2610.40832)|N/A|
-|**2026-10-28**|**Volley3D: Unified 3D Full-Sequence Reconstruction from Monocular Broadcasts**|Noâm Boussouf et.al.|[2610.38358](http://arxiv.org/abs/2610.38358)|N/A|
-|**2026-10-28**|**GPA-VGGT: Geometry-Preserving Acceleration of VGGT**|Muyeol Sung et.al.|[2610.37000](http://arxiv.org/abs/2610.37000)|N/A|
 

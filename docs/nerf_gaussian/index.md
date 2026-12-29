@@ -14,10 +14,20 @@ title: NeRF & Gaussian
 
 ## NeRF & Gaussian
 
-_Select paper in 2026.10.28 - 2026.12.24_
+_Select paper in 2026.10.29 - 2026.12.28_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting**|Stefan Schulz et.al.|[2612.44502](http://arxiv.org/abs/2612.44502)|N/A|
+|**2026-12-28**|**Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields**|Kohsuke Ide et.al.|[2612.44466](http://arxiv.org/abs/2612.44466)|N/A|
+|**2026-12-27**|**Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction**|Artem Merinov et.al.|[2612.44019](http://arxiv.org/abs/2612.44019)|N/A|
+|**2026-12-27**|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan et.al.|[2612.43588](http://arxiv.org/abs/2612.43588)|N/A|
+|**2026-12-26**|**How Small a Change Can We Trust in the Dark? Differential Gaussian Splatting for Deformation Monitoring**|Shaoqiu Lyu et.al.|[2612.42733](http://arxiv.org/abs/2612.42733)|N/A|
+|**2026-12-26**|**TraNeRF: Fast Transmittance-Based Rendering of Neural Radiance Fields**|Mohammad Ali Moghimi et.al.|[2612.42674](http://arxiv.org/abs/2612.42674)|N/A|
+|**2026-12-26**|**Hybrid Mesh and Gaussian Representations for Efficient Rendering of Radiance Fields**|Victor Rong et.al.|[2612.42598](http://arxiv.org/abs/2612.42598)|N/A|
+|**2026-12-25**|**AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes**|Yuxiang Zhong et.al.|[2612.42302](http://arxiv.org/abs/2612.42302)|N/A|
+|**2026-12-25**|**AGE: Agentic Gaussian Editing in 3D Scenarios**|Hao Qin et.al.|[2612.42191](http://arxiv.org/abs/2612.42191)|N/A|
+|**2026-12-25**|**Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting**|Joan Bernaus Casadesús et.al.|[2612.42018](http://arxiv.org/abs/2612.42018)|N/A|
 |**2026-12-24**|**Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation**|Gilhan Park et.al.|[2612.41358](http://arxiv.org/abs/2612.41358)|N/A|
 |**2026-12-24**|**C $^3$ Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting**|Jiazhen Dong et.al.|[2612.41138](http://arxiv.org/abs/2612.41138)|N/A|
 |**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](http://arxiv.org/abs/2612.41122)|N/A|
@@ -261,6 +271,4 @@ _Select paper in 2026.10.28 - 2026.12.24_
 |**2026-10-30**|**MoRE-GS: Motion-Regime Experts for Future Gaussian Splatting**|Shima Salehi et.al.|[2611.00375](http://arxiv.org/abs/2611.00375)|N/A|
 |**2026-10-29**|**ACD-GS: Asymmetric Curvature-aware Densification for 3D Gaussian Splatting**|Houqiang Zhong et.al.|[2610.39399](http://arxiv.org/abs/2610.39399)|N/A|
 |**2026-10-29**|**COGS: A Diagnostic Benchmark for Attribute-Aware Object-Level 3D Gaussian Splatting Perception**|Zheng Xiao et.al.|[2610.39201](http://arxiv.org/abs/2610.39201)|N/A|
-|**2026-10-28**|**GradSplat: Gradients Inside the Forward Pass for Feed-Forward 3D Gaussian Splatting**|Jingong Chen et.al.|[2610.38951](http://arxiv.org/abs/2610.38951)|N/A|
-|**2026-10-28**|**BudSplat: Feed-forward 3D Gaussian Splatting under a Rendering Budget**|Muyu Xu et.al.|[2610.38278](http://arxiv.org/abs/2610.38278)|N/A|
 
