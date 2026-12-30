@@ -14,7 +14,7 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.29 - 2026.12.28_
+_Select paper in 2026.10.30 - 2026.12.29_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -177,5 +177,4 @@ _Select paper in 2026.10.29 - 2026.12.28_
 |**2026-11-01**|**Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models**|Junfei Wu et.al.|[2611.02026](http://arxiv.org/abs/2611.02026)|N/A|
 |**2026-11-01**|**EgoMo3R: Joint Egocentric Motion and Scene Reconstruction**|Chaitanya Patel et.al.|[2611.01627](http://arxiv.org/abs/2611.01627)|N/A|
 |**2026-10-31**|**SceneBound: How Much Should a Streaming 3D Reconstruction Model Remember?**|Ziming Wang et.al.|[2611.00756](http://arxiv.org/abs/2611.00756)|N/A|
-|**2026-10-29**|**EgoHSI3R: Online 4D Hand-Scene Interaction Reconstruction from Egocentric Video**|Mingzhi Pei et.al.|[2610.40832](http://arxiv.org/abs/2610.40832)|N/A|
 

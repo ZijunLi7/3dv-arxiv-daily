@@ -14,10 +14,12 @@ title: Depth Estimation
 
 ## Depth Estimation
 
-_Select paper in 2026.10.29 - 2026.12.28_
+_Select paper in 2026.10.30 - 2026.12.29_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion**|Dong-Geol Lee et.al.|[2612.46093](http://arxiv.org/abs/2612.46093)|N/A|
+|**2026-12-28**|**VeroDepth: From Feature Fusion to Multi-Scale Belief Verification for Radar-Camera Depth Estimation**|Yanzhang Ren et.al.|[2612.45033](http://arxiv.org/abs/2612.45033)|N/A|
 |**2026-12-28**|**GeoAct: Queryable Geometric Representations for Autonomous Driving**|Hai Yang et.al.|[2612.44652](http://arxiv.org/abs/2612.44652)|N/A|
 |**2026-12-25**|**CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video**|Zhenyong Wei et.al.|[2612.41988](http://arxiv.org/abs/2612.41988)|N/A|
 |**2026-12-24**|**DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery**|Jinqi Bai et.al.|[2612.40617](http://arxiv.org/abs/2612.40617)|N/A|
@@ -25,6 +27,7 @@ _Select paper in 2026.10.29 - 2026.12.28_
 |**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|N/A|
 |**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching**|Yuzhou Wang et.al.|[2612.36254](http://arxiv.org/abs/2612.36254)|N/A|
 |**2026-12-19**|**Seeing Through in Order: Multi-Layer Depth Estimation with Explicit Layer Existence and Raw-Depth Supervision**|Zihao Wang et.al.|[2612.32322](http://arxiv.org/abs/2612.32322)|N/A|
+|**2026-12-29**|**GaugeLift: When Depth Bias and Surface Offset Cancel in Training-Free 3D Object Localization**|Fariha Binta Salim et.al.|[2612.32052](http://arxiv.org/abs/2612.32052)|N/A|
 |**2026-12-23**|**TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation**|Jiayi Yuan et.al.|[2612.30232](http://arxiv.org/abs/2612.30232)|N/A|
 |**2026-12-18**|**SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation**|Jiyoon Kim et.al.|[2612.30118](http://arxiv.org/abs/2612.30118)|N/A|
 |**2026-12-18**|**ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency**|Samuel Harding et.al.|[2612.29900](http://arxiv.org/abs/2612.29900)|N/A|
