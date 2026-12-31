@@ -14,10 +14,14 @@ title: Depth Estimation
 
 ## Depth Estimation
 
-_Select paper in 2026.10.30 - 2026.12.29_
+_Select paper in 2026.10.31 - 2026.12.30_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation**|Hang Xu et.al.|[2612.48226](http://arxiv.org/abs/2612.48226)|N/A|
+|**2026-12-30**|**When RGB goes blind: Robust Depth Estimation via Event-LiDAR Fusion**|Wenhua Ding et.al.|[2612.47901](http://arxiv.org/abs/2612.47901)|N/A|
+|**2026-12-30**|**NEBULA: A Spherical Representation for Panoramic Depth Estimation**|Jerome Quenum et.al.|[2612.47882](http://arxiv.org/abs/2612.47882)|N/A|
+|**2026-12-30**|**AppiaDet: A Deployable Drivable Area Detection Network with Interpretable Geometric Feature Transformation and Infusion**|Yu Ma et.al.|[2612.47790](http://arxiv.org/abs/2612.47790)|N/A|
 |**2026-12-29**|**MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion**|Dong-Geol Lee et.al.|[2612.46093](http://arxiv.org/abs/2612.46093)|N/A|
 |**2026-12-28**|**VeroDepth: From Feature Fusion to Multi-Scale Belief Verification for Radar-Camera Depth Estimation**|Yanzhang Ren et.al.|[2612.45033](http://arxiv.org/abs/2612.45033)|N/A|
 |**2026-12-28**|**GeoAct: Queryable Geometric Representations for Autonomous Driving**|Hai Yang et.al.|[2612.44652](http://arxiv.org/abs/2612.44652)|N/A|
@@ -98,5 +102,4 @@ _Select paper in 2026.10.30 - 2026.12.29_
 |**2026-11-01**|**Depth Anyviewpoint? Evaluating Monocular Depth Over Viewpoint Sequences**|Theo Rode et.al.|[2611.02203](http://arxiv.org/abs/2611.02203)|N/A|
 |**2026-11-01**|**UA-Depth: Uncertainty-Aware Depth Restoration for Material-Agnostic Object Manipulation**|Rui Cao et.al.|[2611.01645](http://arxiv.org/abs/2611.01645)|N/A|
 |**2026-11-01**|**Detecting Generated-Depth Injection Attacks on RGB-D Place Authentication**|Seigo Kawachi et.al.|[2611.01550](http://arxiv.org/abs/2611.01550)|N/A|
-|**2026-10-30**|**FlowMoDE: Coarse-to-fine Flow Matching for Detail-aware Sim-to-Real Monocular Depth Estimation**|Liangjing Shao et.al.|[2610.41190](http://arxiv.org/abs/2610.41190)|N/A|
 

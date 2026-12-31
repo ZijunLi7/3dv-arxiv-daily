@@ -14,10 +14,20 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.30 - 2026.12.29_
+_Select paper in 2026.10.31 - 2026.12.30_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction**|Sourav Ghosh et.al.|[2612.48892](http://arxiv.org/abs/2612.48892)|N/A|
+|**2026-12-30**|**ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction**|Yingbo Xiao et.al.|[2612.48539](http://arxiv.org/abs/2612.48539)|N/A|
+|**2026-12-30**|**Roadside-Aided Drift Correction for Streaming Visual Reconstruction**|Feng Huang et.al.|[2612.48154](http://arxiv.org/abs/2612.48154)|N/A|
+|**2026-12-30**|**PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos**|Jiahe Zhu et.al.|[2612.48124](http://arxiv.org/abs/2612.48124)|N/A|
+|**2026-12-29**|**View-to-Reason: Endowing Unified Multimodal Models with 3D Geometric Awareness**|Srinjay Sarkar et.al.|[2612.47273](http://arxiv.org/abs/2612.47273)|N/A|
+|**2026-12-29**|**PASAR-3D: Skeleton-Guided Part-Level Reconstruction of Road Furniture from a Single Image**|Xinhao Li et.al.|[2612.46247](http://arxiv.org/abs/2612.46247)|N/A|
+|**2026-12-29**|**The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models**|Sammam Mahdi et.al.|[2612.46169](http://arxiv.org/abs/2612.46169)|N/A|
+|**2026-12-29**|**Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction**|Yi Huang et.al.|[2612.46116](http://arxiv.org/abs/2612.46116)|N/A|
+|**2026-12-29**|**HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes**|Zhuowen Yin et.al.|[2612.46049](http://arxiv.org/abs/2612.46049)|N/A|
+|**2026-12-28**|**Fast Active Reconstruction by Omnidirectional View**|Hao Hu et.al.|[2612.45434](http://arxiv.org/abs/2612.45434)|N/A|
 |**2026-12-25**|**Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction**|ShaoWei Huang et.al.|[2612.41763](http://arxiv.org/abs/2612.41763)|N/A|
 |**2026-12-25**|**ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning**|Yixuan Han et.al.|[2612.41688](http://arxiv.org/abs/2612.41688)|N/A|
 |**2026-12-24**|**One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**|Yiran Guan et.al.|[2612.41456](http://arxiv.org/abs/2612.41456)|N/A|
